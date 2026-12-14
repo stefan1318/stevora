@@ -129,3 +129,16 @@ footer{padding:50px clamp(16px,4vw,48px);border-top:1px solid var(--line);max-wi
 .development-layout .form select{min-width:0;width:100%}
 @media(min-width:1241px){.nav nav{gap:clamp(9px,1.1vw,22px)}.nav nav{flex-wrap:wrap;justify-content:flex-end;row-gap:6px}.nav nav a{white-space:nowrap}.nav-r{flex-shrink:0}}
 @media(max-width:760px){.development-layout{grid-template-columns:minmax(0,1fr)}.development-layout figure{width:min(310px,100%);margin-inline:auto}}
+
+/* Brand social profiles — responsive, accessible, with self-contained vector icons. */
+.social-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.social-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:9px 16px;border:1px solid var(--line);border-radius:12px;background:var(--bg2);color:var(--tx);text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap;transition:border-color .18s ease,background-color .18s ease,transform .18s ease}
+.social-link:hover{border-color:var(--ac);background:var(--card);transform:translateY(-2px)}
+.social-link:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.social-icon{width:20px;height:20px;fill:currentColor;flex-shrink:0}
+.social-link--linkedin .social-icon{color:#69b5ff}
+.social-link--instagram .social-icon{color:#ff658e}
+.social-link--tiktok .social-icon{color:#6be8e0}
+.social-link--facebook .social-icon{color:#6aa9ff}
+.social-link--x .social-icon,.social-link--threads .social-icon{color:#f4f7ff}
+@media(max-width:600px){.social-links{gap:8px}.social-link{flex:1 1 calc(50% - 8px);padding:10px;justify-content:center}}
