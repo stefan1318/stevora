@@ -1,6 +1,24 @@
 (function(){
 // EN translations. Bulgarian is the default text kept in the HTML itself.
 var EN={
+  "tab.hub":"Hubs","tab.service":"Services","tab.device":"Devices",
+  "clip.overview":"Overview","clip.browser":"Browser","clip.phone":"Phone",
+  "more": "More",
+  "request": "Enquire",
+  "zone0": "Entrance",
+  "zone1": "Living room",
+  "zone2": "Bedroom",
+  "mode.home": "Home",
+  "mode.moon": "Night",
+  "mode.away": "Away",
+  "intro": "Control lights, climate and appliances in one place. Run your home locally from your phone, tablet or browser.",
+  "explore": "Explore packages",
+  "demo": "Watch demo",
+  "benefit.wifi": "Local control",
+  "benefit.shield": "Private access",
+  "benefit.devices": "iOS, Android & web",
+  "benefit.layers": "No required subscription",
+  "spin": "Rotate the hub · 3D illustration",
   "build.nav": "For developers",
   "build.title": "For builders and property developers",
   "build.intro": "Planning a new apartment building or housing development? We work with your team to decide how residents will control lighting, climate and compatible blinds, and what to allow for in the building installation.",
@@ -78,7 +96,7 @@ var EN={
 "nav.video":"Video","vd.h":"See STEVORA in action","vd.apps.h":"STEVORA on your phone","vd.apps.lead":"Choose the demo for your phone.","vd.live.h":"Browser controls","vd.live.lead":"See how to adjust the lights, set a temperature and check electricity use.","vd.lead":"Take a short tour of the hub, mobile apps and wall panel.",
 "nav.idea":"About","nav.features":"Features","nav.how":"How it works","nav.install":"Packages and pricing","nav.compare":"Comparison","nav.faq":"FAQ","nav.cta":"Enquire",
 "hero.eyebrow":"A smart home operating system",
-"hero.h1":"A smart home <em>your way.</em>",
+"hero.h1":"A smart home<br><em>your way.</em>",
 "hero.lead":"Control your lights, temperature and appliances from a phone, tablet or browser. Choose Bulgarian or English on any screen.",
 "hero.cta1":"Ask about installation","hero.cta2":"Watch the demo",
 "idea.h":"What is STEVORA?",
@@ -185,8 +203,16 @@ function fillSite(){
 }
 document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.lang)})});
 var burger=document.getElementById("burger"),menu=document.getElementById("menu");
-burger.addEventListener("click",function(){var o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
-menu.addEventListener("click",function(){menu.classList.remove("open")});
+burger.addEventListener("click",function(){var o=menu.classList.toggle("open");menu.querySelector("details").open=o;burger.setAttribute("aria-expanded",o)});
+function closeMenu(){
+  menu.classList.remove("open");
+  menu.querySelector("details").open=false;
+  burger.setAttribute("aria-expanded","false");
+}
+document.addEventListener("click",function(e){
+  if(e.target.closest("#menu a") || !e.target.closest("#menu,#burger")) closeMenu();
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape") closeMenu()});
 var f=document.getElementById("form"),m=document.getElementById("form-msg");
 f.addEventListener("submit",function(ev){
   ev.preventDefault();var d=new FormData(f),S=window.SITE||{};
