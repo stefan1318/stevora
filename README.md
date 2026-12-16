@@ -5,8 +5,10 @@ Static website (HTML, CSS, JavaScript) for STEVORA, in Bulgarian and English: id
 Live site: https://stefan1318.github.io/stevora/ (GitHub Pages, branch `main`).
 
 ## Structure
-- `experience.js` — simulated lighting scenes, media and catalogue controls, four hub design views and animated star field. The simulation has no connection to real devices. The new hub is shown in development using design renders.
-- `assets/villa.jpg` — generated architectural visual for the interactive demo.
+- `atmosphere.js` — four living room scenes with simulated lighting, temperature and blinds. Optional background music stops when a video plays, the demo opens or the scene leaves the screen.
+- `experience.js` — room and hub galleries, video controls, interactive demo and package recommendations. The new hub is shown in development using design renders.
+- `assets/interior/` — generated views of the living room and an SVG mask for the window blinds. The architectural image in `assets/villa.jpg` illustrates the section for developers.
+- `assets/fonts/` — locally hosted Manrope fonts and their license.
 - `index.html`, `style.css`, `app.js` — page, styles, language switch and English texts (`data-i18n`).
 - `config.js` — contact data and links to the legal documents (e-mail, phone, owner, privacy, terms, license, notices).
 - `assets/` — logo, screenshots, hub images and the walkthrough videos (`assets/video`, with voice-over and captions, BG and EN. The construction film uses Bulgarian narration and bilingual subtitles).
@@ -19,4 +21,4 @@ Live site: https://stefan1318.github.io/stevora/ (GitHub Pages, branch `main`).
 - Contact: stephan.georgiev13@gmail.com
 
 ## Interactive demo
-The hero and overview open `#demo`. Its local frame loads only on demand. The room views, device controls and energy scenarios run on local sample data. The demo has no device backend. Exiting clears the session. The standalone preview is also available at `demo/index.html?lang=en` or `?lang=bg`.
+The hero and the room gallery open `#demo`. The gallery passes the selected room to the demo. Its local frame loads only on demand. The room views, device controls and energy scenarios run on local sample data. The demo has no device backend. Exiting clears the session. The standalone preview is also available at `demo/index.html?lang=en` or `?lang=bg`.

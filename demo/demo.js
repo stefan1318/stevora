@@ -83,6 +83,11 @@ setInterval(()=>{if(document.querySelector('#demo')?.shadowRoot?.querySelector('
 const render=StevoraSpace.mount(document.querySelector('#demo'),simulate);
 update(demo);
 
+const startRoom = new URLSearchParams(location.search).get('room');
+if (rooms.some(r => r.id === startRoom)) {
+ document.querySelector('#demo').shadowRoot.querySelector('[data-room="'+startRoom+'"]')?.click();
+}
+
 function demoRoute(){
  const key=location.hash.slice(1);
  if(['electricity','heating','pets','rooms','devices','home','hub'].includes(key)){

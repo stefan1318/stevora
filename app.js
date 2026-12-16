@@ -1,6 +1,55 @@
 (function(){
 // EN translations. Bulgarian is the default text kept in the HTML itself.
 var EN={
+  "home": "Home",
+  "ctrl.light": "Lighting",
+  "ctrl.blinds": "Blinds",
+  "ctrl.climate": "Temperature",
+  "overview": "Control your lighting, climate and energy from a single screen.",
+  "watch": "Watch film",
+  "close": "Close",
+  "less": "Decrease",
+  "moreValue": "Increase",
+  "sim": "Simulated living room",
+  "scroll": "Explore",
+  "scene.morning": "Morning",
+  "scene.sunset": "Sunset",
+  "scene.cinema": "Cinema",
+  "scene.night": "Night",
+  "sound": "Ambient music",
+  "immersive": "Room only view",
+  "room.living": "Living room",
+  "room.bed": "Bedroom",
+  "room.kitchen": "Kitchen",
+  "room.office": "Office",
+  "k.rooms": "Interactive home",
+  "scene.lead": "Choose a room and see it from different angles. Open it in the demo to try the device controls.",
+  "try.room": "Enter room",
+  "turn.left": "Rotate left",
+  "center": "Centre",
+  "turn.right": "Rotate right",
+  "pic.vacuum": "Robot vacuum",
+  "pic.scene": "Scenes",
+  "pic.speaker": "Speaker",
+  "pic.lock": "Lock",
+  "pic.hub": "Control centre",
+  "k.features": "Controls",
+  "k.platform": "One system",
+  "k.video": "Video tour",
+  "k.price": "Your setup",
+  "guide.h": "How would you like to start?",
+  "guide.self": "I’ll set it up",
+  "guide.help": "Install it for me",
+  "guide.panel": "Include wall panels",
+  "guide.custom": "Custom project",
+  "k.compare": "Choosing a system",
+  "k.faq": "Help",
+  "plans.more": "What’s included",
+  "k.soon": "STEVORA Cloud",
+  "build.open": "Project film and enquiry form",
+  "k.developers": "New construction",
+  "k.contact": "Enquiries",
+
   "lan.cta": "Check compatibility",
   "lan.info": "Send us the make and model of your devices. We’ll check which ones work over your home network and which need extra equipment.",
   "rev.note": "Explore the design from different angles. These images are 3D renders.",
@@ -14,14 +63,6 @@ var EN={
   "clip.overview":"Overview","clip.browser":"Browser","clip.phone":"Phone",
   "more": "More",
   "request": "Enquire",
-  "zone0": "Entrance",
-  "zone1": "Living room",
-  "zone2": "Bedroom",
-  "mode.home": "Home",
-  "mode.moon": "Night",
-  "mode.away": "Away",
-  "intro": "Control lights, climate and appliances in one place. Run your home locally from your phone, tablet or browser.",
-  "explore": "Explore packages",
   "demo": "Try the demo",
   "try.home": "Explore the demo home",
   "demo.title": "Demo home",
@@ -94,13 +135,10 @@ var EN={
   "hub.next": "New STEVORA Hub · in development",
   "hub.next.desc": "We plan to support direct connections to compatible lights, plugs and sensors. We’re checking which devices will work with the new hub.",
 "nav.video":"Video","vd.h":"See STEVORA in action","vd.apps.h":"STEVORA on your phone","vd.apps.lead":"See rooms, climate and energy on your phone.","vd.live.h":"Browser controls","vd.live.lead":"Open a room and explore brightness and colour controls for a light. See the climate and energy screens too.","vd.lead":"Explore the new STEVORA interface and the next hub design. Screens show a demo home.",
-"nav.idea":"About","nav.features":"Features","nav.how":"How it works","nav.install":"Packages and pricing","nav.compare":"Comparison","nav.faq":"FAQ","nav.cta":"Enquire",
-"hero.eyebrow":"A smart home operating system",
+"nav.idea":"Rooms","nav.features":"Features","nav.how":"How it works","nav.install":"Packages","nav.compare":"Comparison","nav.faq":"FAQ","nav.cta":"Enquire",
 "hero.h1":"A smart home<br><em>your way.</em>",
-"hero.lead":"Control your lights, temperature and appliances from a phone, tablet or browser. Choose Bulgarian or English on any screen.",
 "hero.cta1":"Ask about installation","hero.cta2":"Watch the demo",
 "idea.h":"Your home, room by room",
-"idea.lead":"Choose a room in the 3D view to see its devices. Adjust a light or set the temperature from your phone, wall panel or browser. The hub controls compatible local devices without a cloud subscription.",
 "idea.c1h":"Devices organised by room","idea.c1":"Open the kitchen, living room or bedroom to see the devices connected there.",
 "idea.c2h":"Controls that fit each device","idea.c2":"Switch a lamp on or adjust its brightness if it supports dimming. You can also see when it goes offline.",
 "idea.c3h":"Individual access","idea.c3":"Each person signs in to their own account and sees the devices they have permission to use.",
@@ -113,7 +151,7 @@ var EN={
 "feat.6h":"Voice and text commands","feat.6":"Connect a compatible assistant to control devices by voice or text.",
 "feat.7h":"Users and permissions","feat.7":"Choose who can control devices and protect sign-in with two-factor authentication.",
 "feat.8h":"Maintenance","feat.8":"Back up your system and check for updates in STEVORA.",
-"how.h":"Hub, apps and wall panel",
+"how.h":"One home. Every screen.",
 "how.1":"STEVORA OS runs on your home hub and connects compatible devices. Control them from your browser or the app.",
 "how.2h":"Phone and tablet apps","how.2":"Open the app on Android, iPhone or iPad to control the same devices you see in the browser.",
 "how.3h":"Wall panels","how.3":"Use an Android tablet as a dedicated control screen for a room or your whole home.",
@@ -190,7 +228,7 @@ function setLang(l){
   document.getElementById("burger").setAttribute("aria-label",l==="en"?"Menu":"Меню");
   els.forEach(function(e){var k=e.dataset.i18n;e.innerHTML=(l==="en"&&EN[k]!==undefined)?EN[k]:e.dataset.bg});
   alts.forEach(function(e){var k=e.dataset.i18nAlt;e.setAttribute("alt",(l==="en"&&EN[k])?EN[k]:e.dataset.bg)});
-  document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.lang===l)});
+  document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.lang===l);b.setAttribute("aria-pressed",b.dataset.lang===l)});
   document.title=l==="en"?"STEVORA — A smart home your way":"STEVORA — Умният дом по твоя начин";
   document.querySelectorAll("video[data-film]").forEach(function(video){
     var name=video.dataset.film;
@@ -204,6 +242,7 @@ function setLang(l){
     video.load();
   });
   fillSite();
+  document.dispatchEvent(new Event("languagechange"));
   try{localStorage.setItem("stevora-lang",l)}catch(e){}
 }
 function fillSite(){
@@ -265,10 +304,10 @@ deviceHub.addEventListener("change",function(){
 document.querySelectorAll("[data-pack]").forEach(function(button){
   button.addEventListener("click",function(){
     f.elements.type.value=button.dataset.pack;
-    if(button.dataset.hub) f.elements.hub.value=button.dataset.hub;
+    f.elements.hub.value=button.dataset.hub || "";
   });
 });
 var saved=null;try{saved=localStorage.getItem("stevora-lang")}catch(e){}
 fillSite();
-if(saved==="en"||(!saved&&(navigator.language||"").slice(0,2)!=="bg"))setLang("en");
+setLang(saved==="en"||(!saved&&(navigator.language||"").slice(0,2)!=="bg")?"en":"bg");
 })();
