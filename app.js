@@ -1,6 +1,15 @@
 (function(){
 // EN translations. Bulgarian is the default text kept in the HTML itself.
 var EN={
+  "lan.cta": "Check compatibility",
+  "lan.info": "Send us the make and model of your devices. We’ll check which ones work over your home network and which need extra equipment.",
+  "rev.note": "Explore the design from different angles. These images are 3D renders.",
+  "rev.info": "We’re developing a new hub to connect more devices directly in your home. You’ll be able to dim the lights, adjust the heating and check whether the windows are closed from one place.",
+  "rev.status": "IN DEVELOPMENT",
+  "rev.3": "Front",
+  "rev.2": "Top",
+  "rev.1": "Back",
+  "rev.0": "Overview",
   "tab.hub":"Hubs","tab.service":"Services","tab.device":"Devices",
   "clip.overview":"Overview","clip.browser":"Browser","clip.phone":"Phone",
   "more": "More",
@@ -18,7 +27,6 @@ var EN={
   "benefit.shield": "Private access",
   "benefit.devices": "iOS, Android & web",
   "benefit.layers": "No required subscription",
-  "spin": "Rotate the hub · 3D illustration",
   "build.nav": "For developers",
   "build.title": "For builders and property developers",
   "build.intro": "Planning a new apartment building or housing development? We work with your team to decide how residents will control lighting, climate and compatible blinds, and what to allow for in the building installation.",
@@ -39,35 +47,24 @@ var EN={
   "build.subject": "STEVORA enquiry for a residential development",
   "build.invalid": "Enter your name, company, a valid email address, project location, construction stage and a whole number of homes. Please also tick the consent box.",
 
-  "pack.zigbee.note": "Prices below are for the Zigbee packages.",
-  "pack.matter.h": "Zigbee and Matter package",
-  "pack.matter.p": "A planned package with built-in Zigbee and a Matter over Thread module. It will cost more than the equivalent Zigbee package.",
-  "pack.matter.quote": "Price on request",
-  "pack.matter.cta": "Ask about the Matter package",
+  "pack.standard.note": "Lite and Home packages include the standard STEVORA Hub.",
+  "pack.next.h": "The new STEVORA Hub",
+  "pack.next.p": "We’re developing a new model that connects directly to more devices. It is separate from the current packages.",
+  "pack.next.quote": "Pricing to be announced",
+  "pack.next.cta": "Register interest",
   "catalog.pick": "Show devices for",
   "catalog.all": "All hubs",
-  "catalog.zigbee.h": "Zigbee devices",
-  "catalog.zigbee.p": "For the external-antenna hub, the standard hub and the Matter hub.",
-  "catalog.zigbee.plug.h": "Smart plugs",
-  "catalog.zigbee.plug.p": "Switch connected appliances on or off.",
+  "catalog.wireless.h": "Devices for the new STEVORA Hub",
+  "catalog.wireless.p": "These options are planned. We’ll confirm compatibility with your chosen devices before quoting.",
+  "catalog.wireless.plug.h": "Smart plugs",
+  "catalog.wireless.plug.p": "Switch connected appliances on or off.",
   "catalog.quote": "Price varies by model",
-  "catalog.zigbee.lights.h": "Lights and bulbs",
-  "catalog.zigbee.lights.p": "Control lighting and brightness, depending on the model.",
-  "catalog.zigbee.sensors.h": "Sensors",
-  "catalog.zigbee.sensors.p": "For motion, door or window opening, temperature and humidity.",
-  "catalog.zigbee.cta": "Ask about Zigbee devices",
-  "catalog.matter.h": "Matter over Thread devices",
-  "catalog.matter.p": "Planned options for the Matter hub. We check the model’s compatibility and availability before quoting.",
-  "catalog.matter.plug.h": "Smart plugs",
-  "catalog.matter.plug.p": "Switch connected appliances on or off.",
-  "catalog.matter.lights.h": "Lights and bulbs",
-  "catalog.matter.lights.p": "Control lighting and brightness, depending on the model.",
-  "catalog.matter.sensors.h": "Sensors",
-  "catalog.matter.sensors.p": "For motion, door or window opening, temperature and humidity.",
-  "catalog.matter.cta": "Ask about Matter devices",
-  "topic.matter.package": "Zigbee and Matter package",
-  "topic.devices.zigbee": "Zigbee devices",
-  "topic.devices.matter": "Matter over Thread devices",
+  "catalog.wireless.lights.h": "Lights and bulbs",
+  "catalog.wireless.lights.p": "Control lighting and brightness, depending on the model.",
+  "catalog.wireless.sensors.h": "Sensors",
+  "catalog.wireless.sensors.p": "For motion, door or window opening, temperature and humidity.",
+  "catalog.wireless.cta": "Ask about compatible devices",
+  "topic.next": "Interest in the new STEVORA Hub",
   "ct.hub": "Preferred hub",
   "ct.hub.any": "Undecided",
 
@@ -87,20 +84,18 @@ var EN={
   "topic.install": "System installation",
   "topic.panels": "Wall panels",
   "topic.other": "Other",
-  "hub.classic": "External-antenna hub",
-  "hub.classic.desc": "The external antenna connects the hub to Zigbee devices. STEVORA OS comes pre-installed.",
-  "hub.standard": "Standard hub with built-in Zigbee",
-  "hub.standard.desc": "In development. Pair compatible Zigbee devices directly with the hub. No separate adapter is needed.",
-  "hub.matter": "Zigbee and Matter hub",
-  "hub.matter.desc": "In development. Alongside built-in Zigbee, this model has a module for compatible Matter devices that connect over Thread.",
-"nav.video":"Video","vd.h":"See STEVORA in action","vd.apps.h":"STEVORA on your phone","vd.apps.lead":"Choose the demo for your phone.","vd.live.h":"Browser controls","vd.live.lead":"See how to adjust the lights, set a temperature and check electricity use.","vd.lead":"Take a short tour of the hub, mobile apps and wall panel.",
+  "hub.standard": "STEVORA Hub",
+  "hub.standard.desc": "Control compatible devices on your home network. Some wireless devices require a separate bridge that is not included in the package.",
+  "hub.next": "New STEVORA Hub · in development",
+  "hub.next.desc": "We plan to support direct connections to compatible lights, plugs and sensors. We’re checking which devices will work with the new hub.",
+"nav.video":"Video","vd.h":"See STEVORA in action","vd.apps.h":"STEVORA on your phone","vd.apps.lead":"See rooms, climate and energy on your phone.","vd.live.h":"Browser controls","vd.live.lead":"Open a room and explore brightness and colour controls for a light. See the climate and energy screens too.","vd.lead":"Explore the new STEVORA interface and the next hub design. Screens show a demo home.",
 "nav.idea":"About","nav.features":"Features","nav.how":"How it works","nav.install":"Packages and pricing","nav.compare":"Comparison","nav.faq":"FAQ","nav.cta":"Enquire",
 "hero.eyebrow":"A smart home operating system",
 "hero.h1":"A smart home<br><em>your way.</em>",
 "hero.lead":"Control your lights, temperature and appliances from a phone, tablet or browser. Choose Bulgarian or English on any screen.",
 "hero.cta1":"Ask about installation","hero.cta2":"Watch the demo",
-"idea.h":"What is STEVORA?",
-"idea.lead":"STEVORA connects compatible devices to a hub in your home. Everyday controls run on your home network, with no cloud subscription required.",
+"idea.h":"Your home, room by room",
+"idea.lead":"Choose a room in the 3D view to see its devices. Adjust a light or set the temperature from your phone, wall panel or browser. The hub controls compatible local devices without a cloud subscription.",
 "idea.c1h":"Devices organised by room","idea.c1":"Open the kitchen, living room or bedroom to see the devices connected there.",
 "idea.c2h":"Controls that fit each device","idea.c2":"Switch a lamp on or adjust its brightness if it supports dimming. You can also see when it goes offline.",
 "idea.c3h":"Individual access","idea.c3":"Each person signs in to their own account and sees the devices they have permission to use.",
@@ -117,7 +112,7 @@ var EN={
 "how.1":"STEVORA OS runs on your home hub and connects compatible devices. Control them from your browser or the app.",
 "how.2h":"Phone and tablet apps","how.2":"Open the app on Android, iPhone or iPad to control the same devices you see in the browser.",
 "how.3h":"Wall panels","how.3":"Use an Android tablet as a dedicated control screen for a room or your whole home.",
-"lite.i1":"Hub with STEVORA OS pre-installed, built-in Zigbee and 4 GB of memory. Includes the enclosure, cooling and power supply.","lite.i2":"Access to the Android app by invitation","lite.i3":"We set up and test the hub before shipping.",
+"lite.i1":"STEVORA Hub with STEVORA OS pre-installed.","lite.i2":"Access to the Android app by invitation","lite.i3":"We set up and test the hub before shipping.",
 "lite.fine":"You provide the phone. For visits more than 20 km from Plovdiv, travel costs €0.37 per km beyond the first 20 km each way.",
 "inst.sub":"Individual services",
 "inst.h":"Hubs, packages and services","inst.lead":"Set up STEVORA yourself or book an installation at home. All prices include VAT.",
@@ -133,12 +128,12 @@ var EN={
 "pk4.h":"Custom package","pk4.d":"For extra panels, specific devices or support.","pk4.p":"Custom quote","pk4.s":"after a €50 consultation","pk4.i1":"Home visit and a plan based on your devices","pk4.i2":"On-site or remote support, quoted for the work required",
 "inst.pr3":"From €250 per panel","inst.pr4":"Training is included with installation. A separate session costs €25 plus any travel. On-site and remote support are quoted separately.",
 "ad.h":"Optional devices",
-"ad.1h":"Switches and control modules","ad.1":"Switch lights and compatible appliances on or off.","ad.1p":"from €21 each",
-"ad.2h":"LED strip controllers","ad.2":"Switch LED strips on or off, adjust brightness and use them in lighting scenes.","ad.2p":"from €82 each",
+"ad.1h":"Light and appliance switches","ad.1":"Switch lights and compatible appliances on or off.","ad.1p":"from €21 each",
+"ad.2h":"LED strip controls","ad.2":"Switch LED strips on or off, adjust brightness and use them in lighting scenes.","ad.2p":"from €82 each",
 "ad.3h":"Circuit breaker with energy monitoring","ad.3":"Protects the circuit and measures its energy use. Installation requires a qualified electrician.","ad.3p":"from €116 each",
-"ad.4h":"Smart radiator thermostat","ad.4":"Set a temperature and schedule for each room. The thermostat uses the hub’s built-in Zigbee. We check the fit of your radiator valve during the visit.","ad.4p":"€35 each",
+"ad.4h":"Smart radiator thermostat","ad.4":"Set a temperature and schedule for each room. We check the fit of your radiator valve during the visit.","ad.4p":"€35 each",
 "ad.ph":"Heating package","ad.pi1":"Four smart radiator thermostats","ad.pi3":"Room, temperature and schedule setup is included when you order installation.",
-"ad.fine":"Device prices exclude installation and travel. We check compatibility during the home visit and quote separately for wiring modules and circuit breakers.",
+"ad.fine":"Device prices exclude installation and travel. We quote for installation after the home visit.",
 "nav.soon":"In development",
 "sn.h":"Cloud services in development","sn.lead":"We’re developing services for diagnostics, support and voice control. You can use local home controls without these services.",
 "sn.1h":"STEVORA Cloud Basic","sn.1d":"Updates on your hub’s condition.","sn.1p":"€0","sn.1s":"included","sn.1i1":"With your consent, the hub reports its software version, hardware details and detected issues.","sn.1i2":"See alerts and recommendations in STEVORA.","sn.1i3":"Reports exclude your name, address and contact details.",
@@ -172,7 +167,7 @@ var EN={
 "pv.h":"Privacy","pv.p1":"This site uses no tracking cookies, ads or external scripts. Your enquiry is sent only when you select Send in your email app.",
 "pv.p2":"For information about data from your home system, see the <a data-site-href=\"privacy\" href=\"https://github.com/stefan1318/stevora-os-updates/blob/main/PRIVACY.md\">STEVORA privacy policy</a>. You can also read it during installation.",
 "tm.h":"Licences and terms","tm.p1":"STEVORA is proprietary software. Open-source components retain their own licences.<br><a data-site-href=\"terms\" href=\"https://github.com/stefan1318/stevora-os-updates/blob/main/TERMS.md\">terms of use</a> · <a data-site-href=\"license\" href=\"https://github.com/stefan1318/stevora-os-updates/blob/main/LICENSE\">STEVORA licence</a> · <a data-site-href=\"notices\" href=\"https://github.com/stefan1318/stevora-os-updates/blob/main/THIRD_PARTY_NOTICES.md\">third-party licences</a>",
-"alt.ipad":"STEVORA home screen on iPad with room controls","alt.phone":"Lighting controls on the iPhone home screen","alt.climate":"Zone temperatures in the app","alt.energy":"Electricity use in the app","alt.ai":"Assistant screen for voice and text commands","alt.room":"Wall panel with room controls","alt.penergy":"Energy dashboard on a wall panel",
+"alt.os":"Living room and device controls in STEVORA OS","alt.phone":"Living room on iPhone","alt.climate":"Zone temperatures in the app","alt.energy":"Electricity use in the app","alt.light":"Light brightness and colour on iPhone","alt.room":"Wall panel with room controls","alt.penergy":"Energy dashboard on a wall panel",
 "js.noemail":"Please call the number below to get in touch.","js.consent":"Enter your name and email address and tick the consent box.","js.ok":"If your email app doesn’t open, contact us at the email address below.",
 "js.sub":"STEVORA enquiry"
 };
@@ -192,7 +187,17 @@ function setLang(l){
   alts.forEach(function(e){var k=e.dataset.i18nAlt;e.setAttribute("alt",(l==="en"&&EN[k])?EN[k]:e.dataset.bg)});
   document.querySelectorAll(".lang button").forEach(function(b){b.classList.toggle("on",b.dataset.lang===l)});
   document.title=l==="en"?"STEVORA — A smart home your way":"STEVORA — Умният дом по твоя начин";
-  var tv=document.getElementById('tour');if(tv){var wasPlaying=false;tv.poster='assets/video/poster-'+l+'.jpg?v=voice-20261212';tv.querySelector('source').src='assets/video/stevora-'+l+'.mp4?v=voice-20261212';tv.load()}var lv=document.getElementById('live');if(lv){lv.poster='assets/video/os-live-poster-'+l+'.jpg?v=voice-20261212';lv.querySelector('source').src='assets/video/os-live-'+l+'.mp4?v=voice-20261212';lv.load()}['ios','android'].forEach(function(d){var v=document.getElementById('app-'+d);if(v){v.poster='assets/video/app-'+d+'-poster-'+l+'.jpg?v=voice-20261212';v.querySelector('source').src='assets/video/app-'+d+'-'+l+'.mp4?v=voice-20261212';v.load()}});
+  document.querySelectorAll("video[data-film]").forEach(function(video){
+    var name=video.dataset.film;
+    var base="assets/video/"+name+"-"+l;
+    video.poster="assets/video/"+(name==="stevora"?"":name+"-")+"poster-"+l+".jpg?v=rev16";
+    video.querySelector("source").src=base+".mp4?v=rev16";
+    var track=video.querySelector("track");
+    track.srclang=l;
+    track.label=l==="bg"?"Български":"English";
+    track.src=base+".vtt";
+    video.load();
+  });
   fillSite();
   try{localStorage.setItem("stevora-lang",l)}catch(e){}
 }
@@ -248,7 +253,8 @@ developmentForm.addEventListener("submit",function(event){
 });
 var deviceHub=document.getElementById("device-hub");
 deviceHub.addEventListener("change",function(){
-  document.getElementById("matter-devices").hidden=deviceHub.value==="classic"||deviceHub.value==="zigbee";
+  document.getElementById("lan-devices").hidden=deviceHub.value==="next";
+  document.getElementById("wireless-devices").hidden=deviceHub.value==="standard";
   f.elements.hub.value=deviceHub.value==="all" ? "" : deviceHub.value;
 });
 document.querySelectorAll("[data-pack]").forEach(function(button){

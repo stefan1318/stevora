@@ -36,7 +36,7 @@
   const catalog = switcher('#install','.catalog-page');
   all('a[href="#install"]').forEach(link => link.addEventListener('click',() => catalog(0)));
   function revealAnchor() {
-    if (['#zigbee-devices','#matter-devices'].includes(location.hash)) catalog(3);
+    if (['#lan-devices','#wireless-devices'].includes(location.hash)) catalog(3);
     if (['#app-ios','#app-android'].includes(location.hash)) videoTab(2);
     if (location.hash === '#live') videoTab(1);
   }
@@ -46,20 +46,14 @@
     all('video').forEach(other => { if (other !== player) other.pause() });
   });
 
-  const orbit = document.querySelector('.orbit');
-  const slider = document.querySelector('#rotation');
-  const rotate = () => orbit.style.setProperty('--angle',slider.value+'deg');
-  slider.oninput = rotate;
-  let start;
-  orbit.onpointerdown = event => {
-    orbit.setPointerCapture(event.pointerId);
-    start = event.clientX - slider.valueAsNumber;
-  };
-  orbit.onpointermove = event => {
-    if (!orbit.hasPointerCapture(event.pointerId)) return;
-    slider.value = ((event.clientX - start + 3780) % 360) - 180;
-    rotate();
-  };
+  const angles = all('.angles button');
+  const views = all('.views img');
+  angles.forEach((button,index) => button.onclick = () => {
+    angles.forEach((item,i) => {
+      item.setAttribute('aria-pressed',i === index);
+      views[i].hidden = i !== index;
+    });
+  });
 
   const reveal = new IntersectionObserver(entries => entries.forEach(entry => {
     if (!entry.isIntersecting) return;

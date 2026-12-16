@@ -6,7 +6,7 @@
 <title>STEVORA — Умният дом по твоя начин</title>
 <meta name="description" content="Управлявай осветлението, температурата и уредите със STEVORA. Разгледай хъбовете, пакетите и услугите за инсталация.">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="style.css?v=3d1">
+<link rel="stylesheet" href="style.css?v=rev16">
 </head>
 <body>
 
@@ -64,11 +64,11 @@
 
 <section id="idea" class="sec">
   <div class="overview"><div>
-  <h2 data-i18n="idea.h">Какво е STEVORA?</h2>
-  <p class="sec-lead" data-i18n="idea.lead">STEVORA свързва съвместимите устройства към хъб в дома ти. Ежедневното управление работи в домашната мрежа, без задължителен облачен абонамент.</p>
+  <h2 data-i18n="idea.h">Домът ти, стая по стая</h2>
+  <p class="sec-lead" data-i18n="idea.lead">Избери стая от 3D изгледа и виж устройствата в нея. На телефона, стенния панел и в браузъра можеш да смениш яркостта на лампата или да настроиш климатика. Хъбът управлява съвместимите локални устройства и без облачен абонамент.</p>
 </div>  <div class="hero-shots">
-    <img loading="lazy" class="shot-ipad" src="assets/ipad-home.jpg" alt="Начален екран на STEVORA с управление по стаи на iPad" data-i18n-alt="alt.ipad" width="1300" height="975">
-    <img loading="lazy" class="shot-phone" src="assets/iphone-home.jpg" alt="Управление на осветлението от началния екран на iPhone" data-i18n-alt="alt.phone" width="520" height="1130">
+    <img loading="lazy" class="shot-os" src="assets/os-home.jpg" alt="Дневната и устройствата в STEVORA OS" data-i18n-alt="alt.os" width="1440" height="936">
+    <img loading="lazy" class="shot-phone" src="assets/ios-home.jpg" alt="Дневната на iPhone" data-i18n-alt="alt.phone" width="840" height="1826">
   </div>
 </div>
   <div class="grid g3">
@@ -86,20 +86,20 @@
     <button aria-pressed="false" data-i18n="clip.phone">Телефон</button>
   </div>
   <div class="clip">
-  <p class="sec-lead" data-i18n="vd.lead">Виж хъба, приложенията и стенния панел в кратка демонстрация.</p>
-  <video id="tour" class="tour" controls preload="none" playsinline poster="assets/video/poster-bg.jpg?v=voice-20261212"><source src="assets/video/stevora-bg.mp4?v=voice-20261212" type="video/mp4"></video>
+  <p class="sec-lead" data-i18n="vd.lead">Разгледай новия интерфейс на STEVORA и проекта за следващия хъб. Кадрите са от демонстрационен дом.</p>
+  <video id="tour" data-film="stevora" class="tour" controls preload="none" playsinline poster="assets/video/poster-bg.jpg?v=rev16"><source src="assets/video/stevora-bg.mp4?v=rev16" type="video/mp4"><track kind="captions" src="assets/video/stevora-bg.vtt" srclang="bg" label="Български"></video>
   </div>
   <div class="clip">
   <h3 class="vd-sub" data-i18n="vd.live.h">Управление през браузъра</h3>
-  <p class="sec-lead" data-i18n="vd.live.lead">Виж как се управлява осветлението, настройва се температурата и се следи потреблението на ток.</p>
-  <video id="live" class="tour" controls preload="none" playsinline poster="assets/video/os-live-poster-bg.jpg?v=voice-20261212"><source src="assets/video/os-live-bg.mp4?v=voice-20261212" type="video/mp4"></video>
+  <p class="sec-lead" data-i18n="vd.live.lead">Отвори стая, избери лампа и виж настройките за яркост и цвят. Разгледай и екраните за климат и енергия.</p>
+  <video id="live" data-film="os-live" class="tour" controls preload="none" playsinline poster="assets/video/os-live-poster-bg.jpg?v=rev16"><source src="assets/video/os-live-bg.mp4?v=rev16" type="video/mp4"><track kind="captions" src="assets/video/os-live-bg.vtt" srclang="bg" label="Български"></video>
   </div>
   <div class="clip">
   <h3 class="vd-sub" data-i18n="vd.apps.h">STEVORA на телефона</h3>
-  <p class="sec-lead" data-i18n="vd.apps.lead">Избери демонстрацията за твоя телефон.</p>
+  <p class="sec-lead" data-i18n="vd.apps.lead">Виж как изглеждат стаите, климатът и енергията на твоя телефон.</p>
   <div class="vd-phones">
-    <figure><video id="app-ios" class="tour phone" controls preload="none" playsinline poster="assets/video/app-ios-poster-bg.jpg?v=voice-20261212"><source src="assets/video/app-ios-bg.mp4?v=voice-20261212" type="video/mp4"></video><figcaption>iPhone</figcaption></figure>
-    <figure><video id="app-android" class="tour phone" controls preload="none" playsinline poster="assets/video/app-android-poster-bg.jpg?v=voice-20261212"><source src="assets/video/app-android-bg.mp4?v=voice-20261212" type="video/mp4"></video><figcaption>Android</figcaption></figure>
+    <figure><video id="app-ios" data-film="app-ios" class="tour phone" controls preload="none" playsinline poster="assets/video/app-ios-poster-bg.jpg?v=rev16"><source src="assets/video/app-ios-bg.mp4?v=rev16" type="video/mp4"><track kind="captions" src="assets/video/app-ios-bg.vtt" srclang="bg" label="Български"></video><figcaption>iPhone</figcaption></figure>
+    <figure><video id="app-android" data-film="app-android" class="tour phone" controls preload="none" playsinline poster="assets/video/app-android-poster-bg.jpg?v=rev16"><source src="assets/video/app-android-bg.mp4?v=rev16" type="video/mp4"><track kind="captions" src="assets/video/app-android-bg.vtt" srclang="bg" label="Български"></video><figcaption>Android</figcaption></figure>
   </div>
   </div>
 </section>
@@ -108,9 +108,9 @@
   <h2 data-i18n="feat.h">Какво можеш да управляваш</h2>
   <div class="showcase">
     <div class="phones">
-      <img src="assets/iphone-climate.jpg" alt="Температури по зони в приложението" data-i18n-alt="alt.climate" loading="lazy" width="520" height="1130">
-      <img src="assets/iphone-energy.jpg" alt="Потребление на ток в приложението" data-i18n-alt="alt.energy" loading="lazy" width="520" height="1130">
-      <img src="assets/iphone-ai.jpg" alt="Екран на асистента за текстови и гласови команди" data-i18n-alt="alt.ai" loading="lazy" width="520" height="1130">
+      <img src="assets/ios-climate.jpg" alt="Температури по зони в приложението" data-i18n-alt="alt.climate" loading="lazy" width="840" height="1826">
+      <img src="assets/ios-power.jpg" alt="Потребление на ток в приложението" data-i18n-alt="alt.energy" loading="lazy" width="840" height="1826">
+      <img src="assets/ios-light.jpg" alt="Яркост и цвят на лампа на iPhone" data-i18n-alt="alt.light" loading="lazy" width="840" height="1826">
     </div>
     <ul class="flist">
       <li><b data-i18n="feat.1h">Осветление</b><span data-i18n="feat.1">Включвай лампите по стаи и регулирай яркостта на димируемите модели.</span></li>
@@ -127,17 +127,25 @@
 
 <section id="how" class="sec">
   <h2 data-i18n="how.h">Хъб, приложения и стенен панел</h2>
-  <div class="viewer">
-    <div class="orbit" aria-hidden="true">
-      <div class="model">
-        <div class="lid"><img src="assets/logo.png" alt="">STEVORA</div>
-        <div class="base"></div><div class="front"></div><div class="back"></div>
-        <div class="left"></div><div class="right"></div>
+  <div class="viewer" id="new-hub">
+    <div class="views">
+      <img src="assets/hub-design-hero.jpg" width="1600" height="1000" loading="lazy" alt="">
+      <img src="assets/hub-design-rear.jpg" width="1600" height="1000" loading="lazy" alt="" hidden>
+      <img src="assets/hub-design-top.jpg" width="1600" height="1000" loading="lazy" alt="" hidden>
+      <img src="assets/hub-design-front.jpg" width="1600" height="1000" loading="lazy" alt="" hidden>
+    </div>
+    <div class="rev-copy">
+      <strong data-i18n="rev.status">В РАЗРАБОТКА</strong>
+      <h3>STEVORA Hub</h3>
+      <p data-i18n="rev.info">Подготвяме нов хъб, за да свързваш повече устройства директно у дома. От едно място ще можеш да приглушиш осветлението, да настроиш отоплението и да провериш дали прозорците са затворени.</p>
+      <p class="fine" data-i18n="rev.note">Разгледай дизайна от различни страни. Показаните изображения са 3D визуализации.</p>
+      <div class="angles">
+        <button type="button" aria-pressed="true" data-i18n="rev.0">Общ вид</button>
+        <button type="button" aria-pressed="false" data-i18n="rev.1">Отзад</button>
+        <button type="button" aria-pressed="false" data-i18n="rev.2">Отгоре</button>
+        <button type="button" aria-pressed="false" data-i18n="rev.3">Отпред</button>
       </div>
     </div>
-    <label><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 1 3 7M3 5v7h7"/></svg><span data-i18n="spin">Завърти хъба · 3D илюстрация</span>
-      <input type="range" min="-180" max="180" value="-32" id="rotation">
-    </label>
   </div>
   <div class="grid g3">
     <article class="card big"><span class="num">1</span><h3>STEVORA OS</h3><p data-i18n="how.1">STEVORA OS работи на хъба у дома и свързва съвместимите устройства. Управляваш ги от браузъра или приложението.</p></article>
@@ -145,8 +153,8 @@
     <article class="card big"><span class="num">3</span><h3 data-i18n="how.3h">Стенни панели</h3><p data-i18n="how.3">Използвай Android таблет като постоянен екран за една стая или за целия дом.</p></article>
   </div>
   <div class="panels">
-    <img src="assets/panel-room.jpg" alt="Стенен панел с управление на стая" data-i18n-alt="alt.room" loading="lazy" width="1300" height="813">
-    <img src="assets/panel-energy.jpg" alt="Екран за енергия на стенен панел" data-i18n-alt="alt.penergy" loading="lazy" width="1300" height="813">
+    <img src="assets/panel-bed.jpg" alt="Стенен панел с управление на стая" data-i18n-alt="alt.room" loading="lazy" width="1440" height="900">
+    <img src="assets/panel-power.jpg" alt="Екран за енергия на стенен панел" data-i18n-alt="alt.penergy" loading="lazy" width="1440" height="900">
   </div>
 </section>
 
@@ -160,27 +168,27 @@
     <button aria-pressed="false" data-i18n="tab.device">Устройства</button>
   </div>
   <div class="catalog-page">
-  <p class="fine" data-i18n="pack.zigbee.note">Посочените цени са за пакетите със Zigbee.</p>
+  <p class="fine" data-i18n="pack.standard.note">Пакетите Lite и Дом включват стандартния STEVORA Hub.</p>
   <div class="packs">
     <article class="pack"><h3>STEVORA Lite</h3><p class="pk-d" data-i18n="pk1.d">За самостоятелна настройка у дома.</p><div class="pk-p"><b data-i18n="pk1.price">284 €</b><small data-i18n="pk.fin">с включен ДДС</small></div>
-      <ul class="ul"><li data-i18n="lite.i1">Хъб с предварително инсталирана STEVORA OS, вграден Zigbee и 4 GB памет. Включени са корпус, охлаждане и захранване.</li><li data-i18n="lite.i2">Достъп с покана до приложението за Android</li><li data-i18n="lite.i3">Подготвяме и тестваме хъба преди изпращане.</li><li data-i18n="pk.w">1 година гаранция за производствени дефекти на хардуера</li></ul>
-      <a class="btn btn-sm" href="#contact" data-pack="STEVORA Lite" data-i18n="pk.cta">Към запитването</a></article>
+      <ul class="ul"><li data-i18n="lite.i1">STEVORA Hub с предварително инсталирана STEVORA OS.</li><li data-i18n="lite.i2">Достъп с покана до приложението за Android</li><li data-i18n="lite.i3">Подготвяме и тестваме хъба преди изпращане.</li><li data-i18n="pk.w">1 година гаранция за производствени дефекти на хардуера</li></ul>
+      <a class="btn btn-sm" href="#contact" data-hub="standard" data-pack="STEVORA Lite" data-i18n="pk.cta">Към запитването</a></article>
     <article class="pack hot"><h3 data-i18n="pk2.title">STEVORA Lite с инсталация</h3><div class="pk-p"><b data-i18n="pk2.price">404 €</b><small data-i18n="pk.travel">+ пътни разходи над 20 км от Пловдив</small></div>
       <ul class="ul"><li data-i18n="pk2.i1">Всичко от STEVORA Lite</li><li data-i18n="pk2.i2">Оглед, инсталация и настройка на място (120 €)</li><li data-i18n="pk2.i3">Обучение у дома при инсталацията</li></ul>
-      <a class="btn btn-sm" href="#contact" data-pack="STEVORA Lite + Инсталация" data-i18n="pk.cta">Към запитването</a></article>
+      <a class="btn btn-sm" href="#contact" data-hub="standard" data-pack="STEVORA Lite + Инсталация" data-i18n="pk.cta">Към запитването</a></article>
     <article class="pack"><h3 data-i18n="pk3.h">STEVORA Дом</h3><p class="pk-d" data-i18n="pk3.d">За управление от два стенни панела.</p><div class="pk-p"><b data-i18n="pk3.p">от 904 €</b><small data-i18n="pk.travel">+ пътни разходи над 20 км от Пловдив</small></div>
       <ul class="ul"><li data-i18n="pk3.i1">Хъбът и всички услуги от Lite с инсталация</li><li data-i18n="pk3.i2">Два таблета за стена с настройка и монтаж, от 250 € всеки</li><li data-i18n="pk3.i3">1 година гаранция за производствени дефекти на всички компоненти</li></ul>
-      <a class="btn btn-sm" href="#contact" data-pack="STEVORA Дом" data-i18n="pk.cta">Към запитването</a></article>
+      <a class="btn btn-sm" href="#contact" data-hub="standard" data-pack="STEVORA Дом" data-i18n="pk.cta">Към запитването</a></article>
     <article class="pack"><h3 data-i18n="pk4.h">Пакет по поръчка</h3><p class="pk-d" data-i18n="pk4.d">За допълнителни панели, специфични устройства или поддръжка.</p><div class="pk-p"><b data-i18n="pk4.p">индивидуална оферта</b><small data-i18n="pk4.s">след консултация за 50 €</small></div>
       <ul class="ul"><li data-i18n="pk4.i1">Оглед и план според устройствата в дома</li><li data-i18n="pk4.i2">Цена за поддръжка според проблема, на място или от разстояние</li></ul>
       <a class="btn btn-sm" href="#contact" data-pack="custom" data-i18n="pk.cta">Към запитването</a></article>
   </div>
   <div class="packs one">
     <article class="pack">
-      <h3 data-i18n="pack.matter.h">Пакет със Zigbee и Matter</h3>
-      <p class="pk-d" data-i18n="pack.matter.p">Планиран пакет с вграден Zigbee и модул за Matter през Thread. Ще струва повече от съответния пакет със Zigbee.</p>
-      <p class="price ok" data-i18n="pack.matter.quote">Цена при запитване</p>
-      <a class="btn" href="#contact" data-pack="matter-package" data-hub="matter" data-i18n="pack.matter.cta">Попитай за Matter пакета</a>
+      <h3 data-i18n="pack.next.h">Новият STEVORA Hub</h3>
+      <p class="pk-d" data-i18n="pack.next.p">Разработваме нов модел за директна връзка с повече устройства. Той ще се предлага отделно от сегашните пакети.</p>
+      <p class="price ok" data-i18n="pack.next.quote">Цената предстои да се обяви</p>
+      <a class="btn" href="#contact" data-pack="next-interest" data-hub="next" data-i18n="pack.next.cta">Заяви интерес</a>
     </article>
   </div>
   <p class="fine" data-i18n="lite.fine">Телефонът се осигурява отделно. За посещения на повече от 20 км от Пловдив пътните разходи са 0,37 €/км за разстоянието над 20 км във всяка посока.</p>
@@ -189,9 +197,8 @@
   <div class="catalog-page">
   <h3 class="sub" data-i18n="inst.models">Модели STEVORA Hub</h3>
   <div class="hub-options">
-    <article class="pack"><img src="assets/hub-hero.jpg" alt="" loading="lazy"><h3 data-i18n="hub.classic">Хъб с външна антена</h3><p data-i18n="hub.classic.desc">Външната антена служи за връзка със Zigbee устройства. STEVORA OS е предварително инсталирана.</p></article>
-    <article class="pack"><img src="assets/hub-standard.jpg" alt="" loading="lazy"><h3 data-i18n="hub.standard">Базов хъб с вграден Zigbee</h3><p data-i18n="hub.standard.desc">Модел в разработка. Съвместимите Zigbee устройства се свързват директно, без отделен адаптер.</p></article>
-    <article class="pack"><img src="assets/hub-matter.jpg" alt="" loading="lazy"><h3 data-i18n="hub.matter">Хъб със Zigbee и Matter</h3><p data-i18n="hub.matter.desc">Модел в разработка. Освен вградения Zigbee има модул за съвместими Matter устройства, които работят през Thread.</p></article>
+    <article class="pack"><img src="assets/os-home.jpg" alt="" loading="lazy"><h3 data-i18n="hub.standard">STEVORA Hub</h3><p data-i18n="hub.standard.desc">Управлявай съвместими устройства през домашната мрежа. За някои безжични устройства е нужна допълнителна връзка, която не е включена в пакета.</p></article>
+    <article class="pack"><img src="assets/hub-design-hero.jpg" alt="" loading="lazy"><h3 data-i18n="hub.next">Новият STEVORA Hub · в разработка</h3><p data-i18n="hub.next.desc">Планираме директно свързване на съвместими лампи, контакти и сензори. Проверяваме кои устройства ще работят с новия хъб.</p></article>
   </div>
   </div>
   <div class="catalog-page">
@@ -205,32 +212,32 @@
   </div>
   <div class="catalog-page">
   <h3 class="sub" data-i18n="ad.h">Допълнителни устройства</h3>
-  <label class="catalog-filter" for="device-hub"><span data-i18n="catalog.pick">Покажи устройства за</span><select id="device-hub" aria-controls="zigbee-devices matter-devices"><option value="all" data-i18n="catalog.all">Всички хъбове</option><option value="classic" data-i18n="hub.classic">Хъб с външна антена</option><option value="zigbee" data-i18n="hub.standard">Базов хъб с вграден Zigbee</option><option value="matter" data-i18n="hub.matter">Хъб със Zigbee и Matter</option></select></label>
-<div id="zigbee-devices">
-<h3 class="sub" data-i18n="catalog.zigbee.h">Zigbee устройства</h3>
-<p class="fine" data-i18n="catalog.zigbee.p">За хъба с външна антена, базовия хъб и хъба с Matter.</p>
+  <label class="catalog-filter" for="device-hub"><span data-i18n="catalog.pick">Покажи устройства за</span><select id="device-hub" aria-controls="lan-devices wireless-devices"><option value="all" data-i18n="catalog.all">Всички хъбове</option><option value="standard" data-i18n="hub.standard">STEVORA Hub</option><option value="next" data-i18n="hub.next">Новият STEVORA Hub · в разработка</option></select></label>
+<div id="lan-devices">
+  <h3 class="sub">STEVORA Hub</h3>
+  <p data-i18n="lan.info">Изпрати ни марката и модела на устройствата у дома. Ще проверим кои можеш да управляваш през домашната мрежа и за кои ще ти трябва допълнително оборудване.</p>
+  <a class="btn" href="#contact" data-pack="custom" data-hub="standard" data-i18n="lan.cta">Провери съвместимостта</a>
+</div>
+<div id="wireless-devices">
+<h3 class="sub" data-i18n="catalog.wireless.h">Устройства за новия STEVORA Hub</h3>
+<p class="fine" data-i18n="catalog.wireless.p">Това са планирани възможности. Преди оферта ще потвърдим съвместимостта на избраните устройства.</p>
   <div class="grid g4 opts">
-    <article class="card pkg"><h3 data-i18n="ad.1h">Ключове и модули</h3><p data-i18n="ad.1">За включване и изключване на осветление и съвместими уреди.</p><div class="price ok" data-i18n="ad.1p">от 21 € на брой</div></article>
-    <article class="card pkg"><h3 data-i18n="ad.2h">Модули за LED ленти</h3><p data-i18n="ad.2">За включване, регулиране на яркостта и управление на LED ленти чрез сцени.</p><div class="price ok" data-i18n="ad.2p">от 82 € на брой</div></article>
+    <article class="card pkg"><h3 data-i18n="ad.1h">Ключове за осветление и уреди</h3><p data-i18n="ad.1">За включване и изключване на осветление и съвместими уреди.</p><div class="price ok" data-i18n="ad.1p">от 21 € на брой</div></article>
+    <article class="card pkg"><h3 data-i18n="ad.2h">Управление на LED ленти</h3><p data-i18n="ad.2">За включване, регулиране на яркостта и управление на LED ленти чрез сцени.</p><div class="price ok" data-i18n="ad.2p">от 82 € на брой</div></article>
     <article class="card pkg"><h3 data-i18n="ad.3h">Предпазител с измерване на енергията</h3><p data-i18n="ad.3">Защитава електрическата верига и измерва потреблението ѝ. Монтира се само от квалифициран електротехник.</p><div class="price ok" data-i18n="ad.3p">от 116 € на брой</div></article>
-    <article class="card pkg"><h3 data-i18n="ad.4h">Радиаторен термостат</h3><p data-i18n="ad.4">Задаваш температура и график за всяка стая. Термостатът се свързва чрез вградения Zigbee. При огледа проверяваме дали пасва на вентила.</p><div class="price ok" data-i18n="ad.4p">35 € на брой</div></article>
+    <article class="card pkg"><h3 data-i18n="ad.4h">Радиаторен термостат</h3><p data-i18n="ad.4">Задаваш температура и график за всяка стая. При огледа проверяваме дали термостатът пасва на вентила.</p><div class="price ok" data-i18n="ad.4p">35 € на брой</div></article>
   </div>
   <div class="packs one">
     <article class="pack hot"><h3 data-i18n="ad.ph">Пакет „Отопление“</h3><div class="pk-p"><b data-i18n="ad.price">140 €</b><small data-i18n="pk.fin">с включен ДДС</small></div>
       <ul class="ul"><li data-i18n="ad.pi1">4 смарт радиаторни термостата</li><li data-i18n="ad.pi3">При поръчка с инсталация настройваме стаите, температурите и графиците.</li></ul>
-      <a class="btn btn-sm" href="#contact" data-pack="Пакет Отопление" data-i18n="pk.cta">Към запитването</a></article>
+      <a class="btn btn-sm" href="#contact" data-pack="Пакет Отопление" data-hub="next" data-i18n="pk.cta">Към запитването</a></article>
   </div>
 
-<div class="grid g3 opts"><article class="card pkg"><h4 data-i18n="catalog.zigbee.plug.h">Умни контакти</h4><p data-i18n="catalog.zigbee.plug.p">Включване и изключване на свързани уреди.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article><article class="card pkg"><h4 data-i18n="catalog.zigbee.lights.h">Лампи и осветление</h4><p data-i18n="catalog.zigbee.lights.p">Управление на светлината и яркостта според модела.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article><article class="card pkg"><h4 data-i18n="catalog.zigbee.sensors.h">Сензори</h4><p data-i18n="catalog.zigbee.sensors.p">За движение, отваряне на врата или прозорец, температура и влажност.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article></div>
-<a class="btn" href="#contact" data-pack="devices-zigbee" data-hub="" data-i18n="catalog.zigbee.cta">Попитай за Zigbee устройства</a>
+<div class="grid g3 opts"><article class="card pkg"><h4 data-i18n="catalog.wireless.plug.h">Умни контакти</h4><p data-i18n="catalog.wireless.plug.p">Включване и изключване на свързани уреди.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article><article class="card pkg"><h4 data-i18n="catalog.wireless.lights.h">Лампи и осветление</h4><p data-i18n="catalog.wireless.lights.p">Управление на светлината и яркостта според модела.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article><article class="card pkg"><h4 data-i18n="catalog.wireless.sensors.h">Сензори</h4><p data-i18n="catalog.wireless.sensors.p">За движение, отваряне на врата или прозорец, температура и влажност.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article></div>
+<a class="btn" href="#contact" data-pack="Допълнителни опции / Add-ons" data-hub="next" data-i18n="catalog.wireless.cta">Попитай за съвместими устройства</a>
 </div>
-<div id="matter-devices">
-<h3 class="sub" data-i18n="catalog.matter.h">Matter устройства през Thread</h3>
-<p class="fine" data-i18n="catalog.matter.p">Планирани опции за хъба с Matter. Проверяваме съвместимостта и наличността на конкретния модел преди оферта.</p>
-<div class="grid g3 opts"><article class="card pkg"><h4 data-i18n="catalog.matter.plug.h">Умни контакти</h4><p data-i18n="catalog.matter.plug.p">Включване и изключване на свързани уреди.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article><article class="card pkg"><h4 data-i18n="catalog.matter.lights.h">Лампи и осветление</h4><p data-i18n="catalog.matter.lights.p">Управление на светлината и яркостта според модела.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article><article class="card pkg"><h4 data-i18n="catalog.matter.sensors.h">Сензори</h4><p data-i18n="catalog.matter.sensors.p">За движение, отваряне на врата или прозорец, температура и влажност.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article></div>
-<a class="btn" href="#contact" data-pack="devices-matter" data-hub="matter" data-i18n="catalog.matter.cta">Попитай за Matter устройства</a>
-</div>
-  <p class="fine" data-i18n="ad.fine">Цените на допълнителните устройства са без монтаж и пътни разходи. При огледа проверяваме съвместимостта. За свързване на модули и предпазители даваме отделна оферта според електрическата инсталация.</p>
+
+  <p class="fine" data-i18n="ad.fine">Цените на устройствата са без монтаж и пътни разходи. След оглед даваме отделна оферта за монтажа.</p>
   </div>
   <div class="steps">
     <div><b>1</b><span data-i18n="inst.s1">Запитване</span></div>
@@ -297,8 +304,8 @@
   <p class="sec-lead" data-i18n="build.pilot">Можем да започнем с едно пилотно жилище. След оглед уточняваме обхвата и подготвяме оферта за обекта.</p>
   <div class="development-layout">
     <figure>
-      <video id="development-video" class="tour" controls preload="none" playsinline poster="assets/video/new-construction-poster.jpg" width="1080" height="1920">
-        <source src="assets/video/new-construction-bg.mp4" type="video/mp4">
+      <video id="development-video" class="tour" controls preload="none" playsinline poster="assets/video/new-construction-poster.jpg?v=rev16" width="1080" height="1920">
+        <source src="assets/video/new-construction-bg.mp4?v=rev16" type="video/mp4">
         <track kind="captions" src="assets/video/new-construction-bg.vtt" srclang="bg" label="Български">
         <track kind="subtitles" src="assets/video/new-construction-en.vtt" srclang="en" label="English">
       </video>
@@ -340,8 +347,8 @@
     <label><span data-i18n="ct.phone">Телефон (по желание)</span><input name="phone" type="tel" autocomplete="tel"></label>
     <label><span data-i18n="ct.city">Населено място или област</span><input name="city"></label>
     <label class="full"><span data-i18n="ct.type">Тема на запитването</span>
-      <select name="type"><option value="STEVORA Lite" data-i18n="topic.lite">STEVORA Lite</option><option value="STEVORA Lite + Инсталация" data-i18n="topic.installed">STEVORA Lite с инсталация</option><option value="STEVORA Дом" data-i18n="topic.home">STEVORA Дом</option><option value="matter-package" data-i18n="topic.matter.package">Пакет със Zigbee и Matter</option><option value="devices-zigbee" data-i18n="topic.devices.zigbee">Zigbee устройства</option><option value="devices-matter" data-i18n="topic.devices.matter">Matter устройства през Thread</option><option value="custom" data-i18n="topic.custom">Пакет по поръчка</option><option value="Пакет Отопление" data-i18n="topic.heating">Пакет „Отопление“</option><option value="Допълнителни опции / Add-ons" data-i18n="topic.addons">Допълнителни устройства</option><option value="Консултация / Consultation" data-i18n="topic.consult">Консултация</option><option value="Инсталация на системата / System installation" data-i18n="topic.install">Инсталация на системата</option><option value="Стенни панели / Wall panels" data-i18n="topic.panels">Стенни панели</option><option value="Друго / Other" data-i18n="topic.other">Друго</option></select></label>
-    <label class="full"><span data-i18n="ct.hub">Предпочитан хъб</span><select name="hub"><option value="" data-i18n="ct.hub.any">Още не съм избрал</option><option value="classic" data-i18n="hub.classic">Хъб с външна антена</option><option value="zigbee" data-i18n="hub.standard">Базов хъб с вграден Zigbee</option><option value="matter" data-i18n="hub.matter">Хъб със Zigbee и Matter</option></select></label>
+      <select name="type"><option value="STEVORA Lite" data-i18n="topic.lite">STEVORA Lite</option><option value="STEVORA Lite + Инсталация" data-i18n="topic.installed">STEVORA Lite с инсталация</option><option value="STEVORA Дом" data-i18n="topic.home">STEVORA Дом</option><option value="next-interest" data-i18n="topic.next">Интерес към новия STEVORA Hub</option><option value="custom" data-i18n="topic.custom">Пакет по поръчка</option><option value="Пакет Отопление" data-i18n="topic.heating">Пакет „Отопление“</option><option value="Допълнителни опции / Add-ons" data-i18n="topic.addons">Допълнителни устройства</option><option value="Консултация / Consultation" data-i18n="topic.consult">Консултация</option><option value="Инсталация на системата / System installation" data-i18n="topic.install">Инсталация на системата</option><option value="Стенни панели / Wall panels" data-i18n="topic.panels">Стенни панели</option><option value="Друго / Other" data-i18n="topic.other">Друго</option></select></label>
+    <label class="full"><span data-i18n="ct.hub">Предпочитан хъб</span><select name="hub"><option value="" data-i18n="ct.hub.any">Още не съм избрал</option><option value="standard" data-i18n="hub.standard">STEVORA Hub</option><option value="next" data-i18n="hub.next">Новият STEVORA Hub · в разработка</option></select></label>
     <label class="full"><span data-i18n="ct.msg">Твоето запитване</span><textarea name="msg" rows="4"></textarea></label>
     <label class="check full"><input type="checkbox" name="consent" required><span data-i18n="ct.consent">Разрешавам данните ми да бъдат включени в имейла, за да получа отговор.</span></label>
     <button class="btn" type="submit" data-i18n="ct.send">Подготви имейл</button>
@@ -382,7 +389,7 @@
 </footer>
 
 <script src="config.js"></script>
-<script src="app.js?v=3d1"></script>
-<script src="experience.js"></script>
+<script src="app.js?v=rev16"></script>
+<script src="experience.js?v=rev16"></script>
 </body>
 </html>

@@ -5,11 +5,11 @@ Static website (HTML, CSS, JavaScript) for STEVORA, in Bulgarian and English: id
 Live site: https://stefan1318.github.io/stevora/ (GitHub Pages, branch `main`).
 
 ## Structure
-- `experience.js` — simulated lighting scenes, media and catalogue controls, CSS 3D hub rotation and animated star field. The simulation has no connection to real devices. The hub is an illustrative model.
+- `experience.js` — simulated lighting scenes, media and catalogue controls, four hub design views and animated star field. The simulation has no connection to real devices. The new hub is shown in development using design renders.
 - `assets/villa.jpg` — generated architectural visual for the interactive demo.
 - `index.html`, `style.css`, `app.js` — page, styles, language switch and English texts (`data-i18n`).
 - `config.js` — contact data and links to the legal documents (e-mail, phone, owner, privacy, terms, license, notices).
-- `assets/` — logo, screenshots, hub images and the walkthrough videos (`assets/video`, with voice-over, BG and EN).
+- `assets/` — logo, screenshots, hub images and the walkthrough videos (`assets/video`, with voice-over and captions, BG and EN. The construction film uses Bulgarian narration and bilingual subtitles).
 
 ## Notes
 - All prices on the site include VAT.
