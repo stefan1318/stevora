@@ -22,7 +22,12 @@ var EN={
   "mode.away": "Away",
   "intro": "Control lights, climate and appliances in one place. Run your home locally from your phone, tablet or browser.",
   "explore": "Explore packages",
-  "demo": "Watch demo",
+  "demo": "Try the demo",
+  "try.home": "Explore the demo home",
+  "demo.title": "Demo home",
+  "demo.hint": "Choose a room or device. Your actions only affect this simulated home.",
+  "demo.reset": "Reset",
+  "demo.exit": "Exit",
   "benefit.wifi": "Local control",
   "benefit.shield": "Private access",
   "benefit.devices": "iOS, Android & web",
@@ -190,12 +195,12 @@ function setLang(l){
   document.querySelectorAll("video[data-film]").forEach(function(video){
     var name=video.dataset.film;
     var base="assets/video/"+name+"-"+l;
-    video.poster="assets/video/"+(name==="stevora"?"":name+"-")+"poster-"+l+".jpg?v=rev16";
-    video.querySelector("source").src=base+".mp4?v=rev16";
+    video.poster="assets/video/"+(name==="stevora"?"":name+"-")+"poster-"+l+".jpg?v=demo17";
+    video.querySelector("source").src=base+".mp4?v=demo17";
     var track=video.querySelector("track");
     track.srclang=l;
     track.label=l==="bg"?"Български":"English";
-    track.src=base+".vtt";
+    track.src=base+".vtt?v=demo17";
     video.load();
   });
   fillSite();

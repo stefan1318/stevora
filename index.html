@@ -6,7 +6,7 @@
 <title>STEVORA — Умният дом по твоя начин</title>
 <meta name="description" content="Управлявай осветлението, температурата и уредите със STEVORA. Разгледай хъбовете, пакетите и услугите за инсталация.">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="style.css?v=rev16">
+<link rel="stylesheet" href="style.css?v=demo17">
 </head>
 <body>
 
@@ -18,6 +18,7 @@
     <a href="#install" data-i18n="nav.install">Пакети и цени</a>
     <a href="#developers" data-i18n="build.nav">За строители</a>
     <details class="more"><summary><span data-i18n="more">Още</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></summary><div>
+    <a href="#demo" data-i18n="demo">Пробвай демото</a>
     <a href="#video" data-i18n="nav.video">Видео</a>
     <a href="#how" data-i18n="nav.how">Как работи</a>
     <a href="#compare" data-i18n="nav.compare">Сравнение</a>
@@ -34,6 +35,15 @@
   </div>
 </header>
 
+<dialog id="demo" aria-labelledby="demo-title">
+  <header>
+    <strong id="demo-title" data-i18n="demo.title">Демо дом</strong>
+    <span data-i18n="demo.hint">Избери стая или устройство. Управляваш само демонстрационния дом.</span>
+    <button type="button" class="reset-demo" data-i18n="demo.reset">Отначало</button>
+    <button type="button" class="exit-demo" autofocus><span data-i18n="demo.exit">Изход</span> ×</button>
+  </header>
+  <iframe title="STEVORA Demo"></iframe>
+</dialog>
 <main>
 <section class="hero">
   <canvas id="sky" aria-hidden="true"></canvas>
@@ -43,7 +53,7 @@
     <p class="lead"><span data-i18n="intro">Управлявай светлините, климата и уредите от едно място. Локално, от телефона, таблета или браузъра си.</span></p>
     <div class="cta">
       <a class="btn" href="#install"><span data-i18n="explore">Виж пакетите</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
-      <a class="btn btn-ghost" href="#video"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg><span data-i18n="demo">Виж демо</span></a>
+      <a class="btn btn-ghost" href="#demo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg><span data-i18n="demo">Пробвай демото</span></a>
     </div>
   </div>
   <div class="simulation">
@@ -66,10 +76,11 @@
   <div class="overview"><div>
   <h2 data-i18n="idea.h">Домът ти, стая по стая</h2>
   <p class="sec-lead" data-i18n="idea.lead">Избери стая от 3D изгледа и виж устройствата в нея. На телефона, стенния панел и в браузъра можеш да смениш яркостта на лампата или да настроиш климатика. Хъбът управлява съвместимите локални устройства и без облачен абонамент.</p>
-</div>  <div class="hero-shots">
+  <a class="btn" href="#demo" data-i18n="try.home">Влез в демо дома</a>
+</div>  <a href="#demo" class="hero-shots">
     <img loading="lazy" class="shot-os" src="assets/os-home.jpg" alt="Дневната и устройствата в STEVORA OS" data-i18n-alt="alt.os" width="1440" height="936">
     <img loading="lazy" class="shot-phone" src="assets/ios-home.jpg" alt="Дневната на iPhone" data-i18n-alt="alt.phone" width="840" height="1826">
-  </div>
+  </a>
 </div>
   <div class="grid g3">
     <article class="card"><h3 data-i18n="idea.c1h">Устройства по стаи</h3><p data-i18n="idea.c1">Отвори кухнята, дневната или спалнята, за да видиш кои устройства са свързани там.</p></article>
@@ -87,19 +98,19 @@
   </div>
   <div class="clip">
   <p class="sec-lead" data-i18n="vd.lead">Разгледай новия интерфейс на STEVORA и проекта за следващия хъб. Кадрите са от демонстрационен дом.</p>
-  <video id="tour" data-film="stevora" class="tour" controls preload="none" playsinline poster="assets/video/poster-bg.jpg?v=rev16"><source src="assets/video/stevora-bg.mp4?v=rev16" type="video/mp4"><track kind="captions" src="assets/video/stevora-bg.vtt" srclang="bg" label="Български"></video>
+  <video id="tour" data-film="stevora" class="tour" controls preload="none" playsinline poster="assets/video/poster-bg.jpg?v=demo17"><source src="assets/video/stevora-bg.mp4?v=demo17" type="video/mp4"><track kind="captions" src="assets/video/stevora-bg.vtt?v=demo17" srclang="bg" label="Български"></video>
   </div>
   <div class="clip">
   <h3 class="vd-sub" data-i18n="vd.live.h">Управление през браузъра</h3>
   <p class="sec-lead" data-i18n="vd.live.lead">Отвори стая, избери лампа и виж настройките за яркост и цвят. Разгледай и екраните за климат и енергия.</p>
-  <video id="live" data-film="os-live" class="tour" controls preload="none" playsinline poster="assets/video/os-live-poster-bg.jpg?v=rev16"><source src="assets/video/os-live-bg.mp4?v=rev16" type="video/mp4"><track kind="captions" src="assets/video/os-live-bg.vtt" srclang="bg" label="Български"></video>
+  <video id="live" data-film="os-live" class="tour" controls preload="none" playsinline poster="assets/video/os-live-poster-bg.jpg?v=demo17"><source src="assets/video/os-live-bg.mp4?v=demo17" type="video/mp4"><track kind="captions" src="assets/video/os-live-bg.vtt?v=demo17" srclang="bg" label="Български"></video>
   </div>
   <div class="clip">
   <h3 class="vd-sub" data-i18n="vd.apps.h">STEVORA на телефона</h3>
   <p class="sec-lead" data-i18n="vd.apps.lead">Виж как изглеждат стаите, климатът и енергията на твоя телефон.</p>
   <div class="vd-phones">
-    <figure><video id="app-ios" data-film="app-ios" class="tour phone" controls preload="none" playsinline poster="assets/video/app-ios-poster-bg.jpg?v=rev16"><source src="assets/video/app-ios-bg.mp4?v=rev16" type="video/mp4"><track kind="captions" src="assets/video/app-ios-bg.vtt" srclang="bg" label="Български"></video><figcaption>iPhone</figcaption></figure>
-    <figure><video id="app-android" data-film="app-android" class="tour phone" controls preload="none" playsinline poster="assets/video/app-android-poster-bg.jpg?v=rev16"><source src="assets/video/app-android-bg.mp4?v=rev16" type="video/mp4"><track kind="captions" src="assets/video/app-android-bg.vtt" srclang="bg" label="Български"></video><figcaption>Android</figcaption></figure>
+    <figure><video id="app-ios" data-film="app-ios" class="tour phone" controls preload="none" playsinline poster="assets/video/app-ios-poster-bg.jpg?v=demo17"><source src="assets/video/app-ios-bg.mp4?v=demo17" type="video/mp4"><track kind="captions" src="assets/video/app-ios-bg.vtt?v=demo17" srclang="bg" label="Български"></video><figcaption>iPhone</figcaption></figure>
+    <figure><video id="app-android" data-film="app-android" class="tour phone" controls preload="none" playsinline poster="assets/video/app-android-poster-bg.jpg?v=demo17"><source src="assets/video/app-android-bg.mp4?v=demo17" type="video/mp4"><track kind="captions" src="assets/video/app-android-bg.vtt?v=demo17" srclang="bg" label="Български"></video><figcaption>Android</figcaption></figure>
   </div>
   </div>
 </section>
@@ -304,8 +315,8 @@
   <p class="sec-lead" data-i18n="build.pilot">Можем да започнем с едно пилотно жилище. След оглед уточняваме обхвата и подготвяме оферта за обекта.</p>
   <div class="development-layout">
     <figure>
-      <video id="development-video" class="tour" controls preload="none" playsinline poster="assets/video/new-construction-poster.jpg?v=rev16" width="1080" height="1920">
-        <source src="assets/video/new-construction-bg.mp4?v=rev16" type="video/mp4">
+      <video id="development-video" class="tour" controls preload="none" playsinline poster="assets/video/new-construction-poster.jpg?v=demo17" width="1080" height="1920">
+        <source src="assets/video/new-construction-bg.mp4?v=demo17" type="video/mp4">
         <track kind="captions" src="assets/video/new-construction-bg.vtt" srclang="bg" label="Български">
         <track kind="subtitles" src="assets/video/new-construction-en.vtt" srclang="en" label="English">
       </video>
@@ -389,7 +400,7 @@
 </footer>
 
 <script src="config.js"></script>
-<script src="app.js?v=rev16"></script>
-<script src="experience.js?v=rev16"></script>
+<script src="app.js?v=demo17"></script>
+<script src="experience.js?v=demo17"></script>
 </body>
 </html>

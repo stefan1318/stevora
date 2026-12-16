@@ -105,3 +105,44 @@
   reduced.addEventListener('change',refresh);
   document.addEventListener('visibilitychange',refresh);
 })();
+
+// Only load the simulated home when a visitor opens it.
+(() => {
+  const panel = document.querySelector('#demo');
+  const template = panel.querySelector('iframe');
+  template.remove();
+  function start() {
+    // A new frame resets the simulation without adding browser history entries.
+    panel.querySelector('iframe')?.remove();
+    const frame = template.cloneNode();
+    frame.src = 'demo/index.html?lang=' + document.documentElement.lang;
+    panel.append(frame);
+  }
+  function sync() {
+    if (location.hash === '#demo') {
+      if (panel.open) return;
+      document.querySelectorAll('video').forEach(video => video.pause());
+      panel.showModal();
+      start();
+    } else if (panel.open) panel.close();
+  }
+  panel.querySelector('.reset-demo').onclick = start;
+  panel.querySelector('.exit-demo').onclick = () => panel.close();
+  panel.onclose = () => {
+    panel.querySelector('iframe')?.remove();
+    if (location.hash === '#demo') {
+      if (history.state?.demo) history.back();
+      else history.replaceState(null, '', location.pathname + location.search);
+    }
+  };
+  document.querySelectorAll('a[href="#demo"]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.pushState({demo:true}, '', '#demo');
+      sync();
+    });
+  });
+  window.addEventListener('hashchange', sync);
+  sync();
+})();

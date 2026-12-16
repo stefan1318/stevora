@@ -17,3 +17,6 @@ Live site: https://stefan1318.github.io/stevora/ (GitHub Pages, branch `main`).
 - Legal documents live in the public [stevora-os-updates](https://github.com/stefan1318/stevora-os-updates) repository: [PRIVACY.md](https://github.com/stefan1318/stevora-os-updates/blob/main/PRIVACY.md), [TERMS.md](https://github.com/stefan1318/stevora-os-updates/blob/main/TERMS.md), [LICENSE](https://github.com/stefan1318/stevora-os-updates/blob/main/LICENSE), [THIRD_PARTY_NOTICES.md](https://github.com/stefan1318/stevora-os-updates/blob/main/THIRD_PARTY_NOTICES.md).
 - Copyright (c) 2026 Stefan Bojidarov Georgiev. All rights reserved. The STEVORA name and logos are trademarks of the owner; Home Assistant is a trademark of the Open Home Foundation, with which STEVORA is not affiliated.
 - Contact: stephan.georgiev13@gmail.com
+
+## Interactive demo
+The hero and overview open `#demo`. Its local frame loads only on demand. The room views, device controls and energy scenarios run on local sample data. The demo has no device backend. Exiting clears the session. The standalone preview is also available at `demo/index.html?lang=en` or `?lang=bg`.

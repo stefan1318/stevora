@@ -302,3 +302,16 @@ h2{font-size:clamp(32px,3.8vw,56px);line-height:1.12;letter-spacing:-.04em;margi
 @media(max-width:500px){
  .catalog{display:grid;grid-template-columns:1fr 1fr;width:100%}
 }
+
+html:has(#demo[open]){overflow:hidden}
+#demo{margin:0;padding:0;width:100%;height:100dvh;max-width:none;max-height:none;border:0;background:#070d1d;color:var(--tx)}
+#demo[open]{display:flex;flex-direction:column}
+#demo::backdrop{background:#070d1d}
+#demo header{display:flex;align-items:center;gap:14px;padding:8px clamp(12px,2vw,32px);border-bottom:1px solid var(--line);font-size:14px}
+#demo header>span{color:var(--mut)}
+#demo button{font:inherit;color:inherit;background:#10253f;border:1px solid #335571;border-radius:22px;min-height:40px;padding:6px 15px}
+#demo .reset-demo{margin-left:auto}
+#demo .exit-demo{background:#81ecff;color:#061421;font-weight:650}
+#demo iframe{border:0;width:100%;flex:1;min-height:0}
+@media(max-width:850px){#demo header>span{display:none}}
+@media(max-width:430px){#demo header{font-size:13px;gap:7px}#demo button{padding:5px 10px}}
