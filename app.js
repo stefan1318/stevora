@@ -1,6 +1,12 @@
 (function(){
 // EN translations. Bulgarian is the default text kept in the HTML itself.
 var EN={
+  "offer.title": "For the first 50 customers",
+  "offer.text": "Request Lite with installation or Home with two wall panels and get three months of free support and free access to the AI Pro assistant.",
+  "offer.pack": "The first 50 installation customers get free support and the AI Pro assistant for 3 months.",
+  "offer.form": "The first 50 customers across both installation packages get free support and access to the AI Pro assistant for 3 months.",
+  "offer.q": "Who qualifies for the first 50 offer?",
+  "offer.a": "The first 50 customers to request STEVORA Lite with installation (€404) or STEVORA Home with two wall panels (from €904) get three months of free support and free access to the AI Pro assistant. The limit is shared across both packages. The self-setup kit (€284) is excluded.",
   "faq.date": "Installations and ready-to-use kits with the new STEVORA Hub start on 15 March 2027. Submit a request now and we’ll agree a date with you by email or phone.",
   "faq.start": "When do installations begin?",
   "launch.compare": "Compare packages",
@@ -13,7 +19,7 @@ var EN={
   "launch.heading": "Launch date",
   "launch.open": "Installation requests are open",
   "launch.nav": "Installation requests",
-  "launch.now": "Requests open ↗",
+  "launch.now": "First 50 offer ↗",
   "home": "Home",
   "ctrl.light": "Lighting",
   "ctrl.blinds": "Blinds",
@@ -242,12 +248,13 @@ function setLang(l){
   document.querySelectorAll("video[data-film]").forEach(function(video){
     var name=video.dataset.film;
     var base="assets/video/"+name+"-"+l;
+    var version=name==="launch"?"first50":"demo17";
     video.poster="assets/video/"+(name==="stevora"?"":name+"-")+"poster-"+l+".jpg?v=demo17";
-    video.querySelector("source").src=base+".mp4?v=demo17";
+    video.querySelector("source").src=base+".mp4?v="+version;
     var track=video.querySelector("track");
     track.srclang=l;
     track.label=l==="bg"?"Български":"English";
-    track.src=base+".vtt?v=demo17";
+    track.src=base+".vtt?v="+version;
     video.load();
   });
   fillSite();
@@ -285,6 +292,10 @@ f.addEventListener("submit",function(ev){
     subject=(lang==="en" ? "STEVORA advance request" : "Предварителна заявка за STEVORA")+" · "+topic;
     fields.push(lang==="en" ? "Launch" : "Начало");
     values.push(lang==="en" ? "15 March 2027" : "15 март 2027 г.");
+    if (installationOffer()){
+      fields.push(lang==="en" ? "First 50 offer" : "Оферта за първите 50");
+      values.push(lang==="en" ? "Please confirm whether I qualify for 3 months of free support and access to the AI Pro assistant." : "Моля, потвърдете дали получавам 3 месеца безплатна поддръжка и достъп до AI Pro асистента.");
+    }
   }
   openEnquiry(S.email,subject,fields,values,m);
 });
@@ -319,7 +330,11 @@ deviceHub.addEventListener("change",function(){
 function packageSelected(){
   return ["STEVORA Lite","STEVORA Lite + Инсталация","STEVORA Дом","Инсталация на системата / System installation"].includes(f.elements.type.value);
 }
+function installationOffer(){
+  return ["STEVORA Lite + Инсталация","STEVORA Дом"].includes(f.elements.type.value);
+}
 function syncModel(){
+  document.getElementById("form-offer").hidden=!installationOffer();
   var isPackage=packageSelected();
   if (isPackage || f.elements.type.value==="next-interest") f.elements.hub.value="next";
   f.elements.hub.querySelectorAll("option").forEach(function(option){
