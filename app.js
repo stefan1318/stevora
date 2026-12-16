@@ -1,11 +1,24 @@
 (function(){
 // EN translations. Bulgarian is the default text kept in the HTML itself.
 var EN={
+  "faq.date": "Installations and ready-to-use kits with the new STEVORA Hub start on 15 March 2027. Submit a request now and we’ll agree a date with you by email or phone.",
+  "faq.start": "When do installations begin?",
+  "launch.compare": "Compare packages",
+  "launch.note": "Prices include VAT. Travel fees apply for visits more than 20 km from Plovdiv. We’ll arrange a date after receiving your request.",
+  "launch.home": "Home with two wall panels",
+  "launch.kit": "Request a kit",
+  "launch.install": "Request installation",
+  "launch.explain": "That’s when the first STEVORA installations begin and ready-to-use kits become available. Every package includes the new STEVORA Hub, whether you set it up yourself or have us install it.",
+  "launch.day": "15 March 2027",
+  "launch.heading": "Launch date",
+  "launch.open": "Installation requests are open",
+  "launch.nav": "Installation requests",
+  "launch.now": "Requests open ↗",
   "home": "Home",
   "ctrl.light": "Lighting",
   "ctrl.blinds": "Blinds",
   "ctrl.climate": "Temperature",
-  "overview": "Control your lighting, climate and energy from a single screen.",
+  "overview": "First installations and ready-to-use kits with the new STEVORA Hub start on 15 March 2027.",
   "watch": "Watch film",
   "close": "Close",
   "less": "Decrease",
@@ -48,13 +61,13 @@ var EN={
   "k.soon": "STEVORA Cloud",
   "build.open": "Project film and enquiry form",
   "k.developers": "New construction",
-  "k.contact": "Enquiries",
+  "k.contact": "From 15 March 2027",
 
   "lan.cta": "Check compatibility",
   "lan.info": "Send us the make and model of your devices. We’ll check which ones work over your home network and which need extra equipment.",
   "rev.note": "Explore the design from different angles. These images are 3D renders.",
-  "rev.info": "We’re developing a new hub to connect more devices directly in your home. You’ll be able to dim the lights, adjust the heating and check whether the windows are closed from one place.",
-  "rev.status": "IN DEVELOPMENT",
+  "rev.info": "Every package includes the new STEVORA Hub from day one. Control compatible lighting, blinds and heating in one place.",
+  "rev.status": "FROM 15 MARCH 2027",
   "rev.3": "Front",
   "rev.2": "Top",
   "rev.1": "Back",
@@ -62,7 +75,7 @@ var EN={
   "tab.hub":"Hubs","tab.service":"Services","tab.device":"Devices",
   "clip.overview":"Overview","clip.browser":"Browser","clip.phone":"Phone",
   "more": "More",
-  "request": "Enquire",
+  "request": "Sign up",
   "demo": "Try the demo",
   "try.home": "Explore the demo home",
   "demo.title": "Demo home",
@@ -93,11 +106,7 @@ var EN={
   "build.subject": "STEVORA enquiry for a residential development",
   "build.invalid": "Enter your name, company, a valid email address, project location, construction stage and a whole number of homes. Please also tick the consent box.",
 
-  "pack.standard.note": "Lite and Home packages include the standard STEVORA Hub.",
-  "pack.next.h": "The new STEVORA Hub",
-  "pack.next.p": "We’re developing a new model that connects directly to more devices. It is separate from the current packages.",
-  "pack.next.quote": "Pricing to be announced",
-  "pack.next.cta": "Register interest",
+  "pack.hub.note": "Every package includes the new STEVORA Hub from 15 March 2027. You can submit your request today.",
   "catalog.pick": "Show devices for",
   "catalog.all": "All hubs",
   "catalog.wireless.h": "Devices for the new STEVORA Hub",
@@ -110,8 +119,8 @@ var EN={
   "catalog.wireless.sensors.h": "Sensors",
   "catalog.wireless.sensors.p": "For motion, door or window opening, temperature and humidity.",
   "catalog.wireless.cta": "Ask about compatible devices",
-  "topic.next": "Interest in the new STEVORA Hub",
-  "ct.hub": "Preferred hub",
+  "topic.next": "Question about the new STEVORA Hub",
+  "ct.hub": "Model",
   "ct.hub.any": "Undecided",
 
   "inst.models": "STEVORA Hub models",
@@ -121,20 +130,20 @@ var EN={
   "ad.price": "€140",
   "pk2.title": "STEVORA Lite with installation",
   "topic.custom": "Custom package",
-  "topic.lite": "STEVORA Lite",
-  "topic.installed": "STEVORA Lite with installation",
-  "topic.home": "STEVORA Home",
+  "topic.lite": "STEVORA Lite · kit · €284",
+  "topic.installed": "STEVORA Lite with installation · €404",
+  "topic.home": "STEVORA Home · from €904",
   "topic.heating": "Heating package",
   "topic.addons": "Additional devices",
   "topic.consult": "Consultation",
   "topic.install": "System installation",
   "topic.panels": "Wall panels",
   "topic.other": "Other",
-  "hub.standard": "STEVORA Hub",
+  "hub.standard": "Standard STEVORA Hub",
   "hub.standard.desc": "Control compatible devices on your home network. Some wireless devices require a separate bridge that is not included in the package.",
-  "hub.next": "New STEVORA Hub · in development",
-  "hub.next.desc": "We plan to support direct connections to compatible lights, plugs and sensors. We’re checking which devices will work with the new hub.",
-"nav.video":"Video","vd.h":"See STEVORA in action","vd.apps.h":"STEVORA on your phone","vd.apps.lead":"See rooms, climate and energy on your phone.","vd.live.h":"Browser controls","vd.live.lead":"Open a room and explore brightness and colour controls for a light. See the climate and energy screens too.","vd.lead":"Explore the new STEVORA interface and the next hub design. Screens show a demo home.",
+  "hub.next": "New STEVORA Hub",
+  "hub.next.desc": "Included in every package from 15 March 2027. We’ll check compatibility before you choose your devices.",
+"nav.video":"Video","vd.h":"See STEVORA in action","vd.apps.h":"STEVORA on your phone","vd.apps.lead":"See rooms, climate and energy on your phone.","vd.live.h":"Browser controls","vd.live.lead":"Open a room and explore brightness and colour controls for a light. See the climate and energy screens too.","vd.lead":"Explore the interface and the new STEVORA Hub design. The tour shows a demo home.",
 "nav.idea":"Rooms","nav.features":"Features","nav.how":"How it works","nav.install":"Packages","nav.compare":"Comparison","nav.faq":"FAQ","nav.cta":"Enquire",
 "hero.h1":"A smart home<br><em>your way.</em>",
 "hero.cta1":"Ask about installation","hero.cta2":"Watch the demo",
@@ -155,7 +164,7 @@ var EN={
 "how.1":"STEVORA OS runs on your home hub and connects compatible devices. Control them from your browser or the app.",
 "how.2h":"Phone and tablet apps","how.2":"Open the app on Android, iPhone or iPad to control the same devices you see in the browser.",
 "how.3h":"Wall panels","how.3":"Use an Android tablet as a dedicated control screen for a room or your whole home.",
-"lite.i1":"STEVORA Hub with STEVORA OS pre-installed.","lite.i2":"Access to the Android app by invitation","lite.i3":"We set up and test the hub before shipping.",
+"lite.i1":"The new STEVORA Hub with STEVORA OS installed.","lite.i2":"Access to the Android app by invitation","lite.i3":"We set up and test the hub before shipping.",
 "lite.fine":"You provide the phone. For visits more than 20 km from Plovdiv, travel costs €0.37 per km beyond the first 20 km each way.",
 "inst.sub":"Individual services",
 "inst.h":"Hubs, packages and services","inst.lead":"Set up STEVORA yourself or book an installation at home. All prices include VAT.",
@@ -165,7 +174,7 @@ var EN={
 "inst.p4h":"Training and support","inst.p4":"Learn to use your devices and get help with automations or troubleshooting.",
 "inst.pr1":"€50 + travel beyond 20 km from Plovdiv","inst.pr2":"€120 + travel beyond 20 km from Plovdiv",
 "inst.terms":"When you buy the system with our installation service, we deduct the €50 consultation fee from the installation charge. For self-installation, the consultation fee is non-refundable.",
-"pk1.d":"For home setup without an installer.","pk.fin":"incl. VAT","pk.w":"One-year hardware warranty against manufacturing defects","pk.cta":"Enquire about this package","pk.travel":"+ travel beyond 20 km from Plovdiv",
+"pk1.d":"For home setup without an installer.","pk.fin":"incl. VAT","pk.w":"One-year hardware warranty against manufacturing defects","pk.cta":"Send a request","pk.travel":"+ travel beyond 20 km from Plovdiv",
 "pk2.i1":"Everything in STEVORA Lite","pk2.i2":"Home visit, installation and setup (€120)","pk2.i3":"Training at home during installation",
 "pk3.h":"STEVORA Home","pk3.d":"For a home with two wall panels.","pk3.p":"from €904","pk3.i1":"The hub and all services in Lite with installation","pk3.i2":"Two wall-mounted tablets, from €250 each, including app setup and mounting","pk3.i3":"One-year warranty against manufacturing defects on all components",
 "pk4.h":"Custom package","pk4.d":"For extra panels, specific devices or support.","pk4.p":"Custom quote","pk4.s":"after a €50 consultation","pk4.i1":"Home visit and a plan based on your devices","pk4.i2":"On-site or remote support, quoted for the work required",
@@ -197,12 +206,12 @@ var EN={
 "faq.q2":"Do I need to install Home Assistant separately?","faq.a2":"STEVORA OS includes Home Assistant. The STEVORA mobile apps connect only to STEVORA OS.",
 "faq.q3":"What works without an internet connection?","faq.a3":"On your home network, you can control devices that connect locally. Devices that rely on the manufacturer’s cloud still need an internet connection.",
 "faq.q4":"Can I use the devices I already own?","faq.a4":"Send us the make and model. During the consultation, we’ll check compatibility and which features you can use.",
-"faq.q5":"How do I get the mobile app?","faq.a5":"The apps are available by invitation. <a href=\"#contact\">Request access.</a>",
+"faq.q5":"How do I get the mobile app?","faq.a5":"The apps are available by invitation. <a href=\"#contact\" data-topic=\"other\">Request access.</a>",
 "faq.q6":"How much does it cost to get started?","faq.a6":"STEVORA Lite costs €284, or €404 with installation. Prices include VAT. Travel charges apply beyond the first 20 km from Plovdiv. <a href=\"#install\">See packages, services and terms.</a>",
 "faq.q7":"Who can access my home?","faq.a7":"Local devices are controlled on your home network. A technician can access your system remotely only with your permission. <a href=\"#privacy\">Read about privacy.</a>",
 "faq.q8":"Is STEVORA an official Home Assistant product?","faq.a8":"STEVORA is an independent project. Home Assistant is a trademark of the Open Home Foundation.",
-"ct.h":"Contact us","ct.lead":"Choose a package or tell us what you’d like to control at home. You can then review and send your enquiry from your email app.",
-"ct.name":"Name","ct.email":"Email","ct.phone":"Phone (optional)","ct.city":"Town, city or region","ct.type":"What are you interested in?","ct.msg":"Your enquiry",
+"ct.h":"Send your request","ct.lead":"Choose an installation or a ready-to-use kit. Every package includes the new STEVORA Hub. Send the prepared email from your email app so we receive your request. We’ll then agree on a date with you.",
+"ct.name":"Name","ct.email":"Email","ct.phone":"Phone (optional)","ct.city":"Town, city or region","ct.type":"Package or service","ct.msg":"Rooms, devices and preferred dates (optional)",
 "ct.consent":"I agree to include these details in my email so STEVORA can reply.",
 "ct.send":"Create email draft","ct.c1":"Email","ct.c2":"Phone","ct.c3":"Owner",
 "ft.p":"STEVORA is an independent project with no affiliation with or endorsement from Home Assistant or the Open Home Foundation. All trademarks belong to their respective owners.",
@@ -223,7 +232,7 @@ function t(k){return lang==="en"?EN[k]:BG_MSG[k]}
 function setLang(l){
   lang=l;document.documentElement.lang=l;
   document.querySelectorAll("form [role=status]").forEach(function(e){e.textContent="";});
-  document.querySelector('meta[name="description"]').content=l==="en"?"Control lighting, temperature and appliances with STEVORA. Explore home hubs, packages and installation services.":"Управлявай осветлението, температурата и уредите със STEVORA. Разгледай хъбовете, пакетите и услугите за инсталация.";
+  document.querySelector('meta[name="description"]').content=l==="en"?"STEVORA installation requests are open. First installations and ready-to-use kits with the new STEVORA Hub launch on 15 March 2027.":"Приемаме предварителни заявки за STEVORA. Първите инсталации и готовите комплекти с новия STEVORA Hub стартират на 15 март 2027 г.";
   document.querySelector(".lang").setAttribute("aria-label",l==="en"?"Language":"Език");
   document.getElementById("burger").setAttribute("aria-label",l==="en"?"Menu":"Меню");
   els.forEach(function(e){var k=e.dataset.i18n;e.innerHTML=(l==="en"&&EN[k]!==undefined)?EN[k]:e.dataset.bg});
@@ -271,7 +280,13 @@ f.addEventListener("submit",function(ev){
   var hub=f.elements.hub.value ? f.elements.hub.selectedOptions[0].textContent : "";
   var fields=lang==="en" ? ["Name", "Email", "Phone", "Town or region", "Topic", "Hub", "Message"] : ["Име", "Имейл", "Телефон", "Населено място или област", "Тема", "Хъб", "Съобщение"];
   var values=[d.get("name"),d.get("email"),d.get("phone"),d.get("city"),topic,hub,d.get("msg")];
-  openEnquiry(S.email,t("js.sub"),fields,values,m);
+  var subject=t("js.sub");
+  if (packageSelected()) {
+    subject=(lang==="en" ? "STEVORA advance request" : "Предварителна заявка за STEVORA")+" · "+topic;
+    fields.push(lang==="en" ? "Launch" : "Начало");
+    values.push(lang==="en" ? "15 March 2027" : "15 март 2027 г.");
+  }
+  openEnquiry(S.email,subject,fields,values,m);
 });
 function openEnquiry(email,subject,fields,values,status){
   var body=values.map(function(value,i){return value ? fields[i]+": "+value : ""}).filter(Boolean).join("\n");
@@ -299,12 +314,33 @@ var deviceHub=document.getElementById("device-hub");
 deviceHub.addEventListener("change",function(){
   document.getElementById("lan-devices").hidden=deviceHub.value==="next";
   document.getElementById("wireless-devices").hidden=deviceHub.value==="standard";
-  f.elements.hub.value=deviceHub.value==="all" ? "" : deviceHub.value;
+
+});
+function packageSelected(){
+  return ["STEVORA Lite","STEVORA Lite + Инсталация","STEVORA Дом","Инсталация на системата / System installation"].includes(f.elements.type.value);
+}
+function syncModel(){
+  var isPackage=packageSelected();
+  if (isPackage || f.elements.type.value==="next-interest") f.elements.hub.value="next";
+  f.elements.hub.querySelectorAll("option").forEach(function(option){
+    option.disabled=(isPackage || f.elements.type.value==="next-interest") && option.value!=="next";
+  });
+  m.textContent="";
+}
+f.elements.type.addEventListener("change",syncModel);
+window.addEventListener("pageshow",syncModel);
+syncModel();
+document.addEventListener("click",function(e){
+  if(e.target.closest('[data-topic="other"]')){
+    f.elements.type.value="Друго / Other";
+    syncModel();
+  }
 });
 document.querySelectorAll("[data-pack]").forEach(function(button){
   button.addEventListener("click",function(){
     f.elements.type.value=button.dataset.pack;
     f.elements.hub.value=button.dataset.hub || "";
+    syncModel();
   });
 });
 var saved=null;try{saved=localStorage.getItem("stevora-lang")}catch(e){}

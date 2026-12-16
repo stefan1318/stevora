@@ -4,12 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STEVORA — Умният дом по твоя начин</title>
-<meta name="description" content="Управлявай осветлението, температурата и уредите със STEVORA. Разгледай хъбовете, пакетите и услугите за инсталация.">
+<meta name="description" content="Приемаме предварителни заявки за STEVORA. Първите инсталации и готовите комплекти с новия STEVORA Hub стартират на 15 март 2027 г.">
 <link rel="preload" href="assets/interior/sunset.webp" as="image" fetchpriority="high">
 <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="STEVORA · Приемаме предварителни заявки">
+<meta property="og:description" content="Приемаме предварителни заявки за STEVORA. Първите инсталации и готовите комплекти с новия STEVORA Hub стартират на 15 март 2027 г.">
+<meta property="og:image" content="https://stefan1318.github.io/stevora/assets/launch-share.jpg">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#0b0b10">
 <link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="style.css?v=panorama1">
+<link rel="stylesheet" href="style.css?v=launch27">
 </head>
 <body id="top">
 
@@ -22,6 +26,7 @@
     <a href="#how">STEVORA Hub</a>
     <a href="#install" data-i18n="nav.install">Пакети</a>
     <details class="more"><summary><span data-i18n="more">Още</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></summary><div>
+    <a href="#start" data-i18n="launch.nav">Предварителни заявки</a>
     <a href="#demo" data-i18n="demo">Пробвай демото</a>
     <a href="#video" data-i18n="nav.video">Видео</a>
     <a href="#developers" data-i18n="build.nav">За строители</a>
@@ -34,7 +39,7 @@
     <div class="lang" role="group" aria-label="Език">
       <svg class="icon i-globe" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h20M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20Zm0 0c-6 5-6 15 0 20 6-5 6-15 0-20Z"/></svg><button data-lang="bg" class="on">BG</button><i></i><button data-lang="en">EN</button>
     </div>
-    <a class="btn btn-sm" href="#contact"><span data-i18n="request">Запитване</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a class="btn btn-sm" href="#start"><span data-i18n="request">Подай заявка</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     <button class="burger" aria-label="Меню" aria-expanded="false" id="burger" aria-controls="menu"><span></span><span></span></button>
   </div>
 </header>
@@ -65,12 +70,12 @@
     </div>
   </div>
   <div class="hero-text">
-    <p class="eyebrow"><i></i> STEVORA OS</p>
+    <a class="eyebrow" href="#start"><i></i><span data-i18n="launch.now">Приемаме заявки ↗</span></a>
     <h1 id="headline" data-i18n="hero.h1">Умният дом<br><em>по твоя начин.</em></h1>
-    <p class="lead"><span data-i18n="overview">Управлявай светлината, климата и енергията у дома от един екран.</span></p>
+    <p class="lead"><span data-i18n="overview">От 15 март 2027 г. започваме инсталациите и предлагаме готови комплекти с новия STEVORA Hub.</span></p>
     <div class="cta">
       <a class="btn" href="#demo"><span data-i18n="demo">Пробвай демото</span><svg class="icon i-diagonal" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-      <a class="watch" href="#video"><i><svg class="icon i-play" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 4.5a1 1 0 0 1 1.5-.85l12 7.5a1 1 0 0 1 0 1.7L8 20.35a1 1 0 0 1-1.5-.85Z"/></svg></i><span data-i18n="watch">Виж видеото</span></a>
+      <a class="watch" href="#start"><i><svg class="icon i-play" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 4.5a1 1 0 0 1 1.5-.85l12 7.5a1 1 0 0 1 0 1.7L8 20.35a1 1 0 0 1-1.5-.85Z"/></svg></i><span data-i18n="watch">Виж видеото</span></a>
     </div>
   </div>
   <div class="controls">
@@ -97,7 +102,7 @@
     <small><span data-i18n="sim">Демо дневна</span></small>
   </div>
   <div class="scene-bar">
-    <a href="#idea" class="scroll-link"><svg class="icon i-down" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg><span data-i18n="scroll">Разгледай</span></a>
+    <a href="#start" class="scroll-link"><svg class="icon i-down" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg><span data-i18n="scroll">Разгледай</span></a>
     <div class="modes">
       <button data-mode="morning" aria-pressed="false"><svg class="icon i-sun" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0Z"/></svg><span data-i18n="scene.morning">Сутрин</span></button>
       <button data-mode="sunset" aria-pressed="true"><svg class="icon i-sunset" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 16h20M5 20h14M6 13a6 6 0 1 1 12 0m-16-2 1.2.2M5 5l1 1m6-4v1.5M19 5l-1 1m4 5-1.2.2"/></svg><span data-i18n="scene.sunset">Залез</span></button>
@@ -108,6 +113,26 @@
       <button id="sound" aria-pressed="false"><i class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></i><span class="sr"><span data-i18n="sound">Фонова музика</span></span></button>
       <button id="expand" aria-pressed="false"><svg class="icon i-expand" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5M3 15v5h5m8 0h5v-5"/></svg><svg class="icon i-shrink" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3v6H2m20 0h-6V3M2 15h6v6m8 0v-6h6"/></svg><span class="sr"><span data-i18n="immersive">Изглед само на стаята</span></span></button>
     </div>
+  </div>
+</section>
+<section id="start" class="sec start" aria-labelledby="launch-title">
+  <div class="launch-copy">
+    <div class="kicker"><span data-i18n="launch.open">Приемаме предварителни заявки</span></div>
+    <h2 id="launch-title"><span data-i18n="launch.heading">Започваме на</span><br><time datetime="2027-03-15"><span data-i18n="launch.day">15 март 2027 г.</span></time></h2>
+    <p class="sec-lead"><span data-i18n="launch.explain">Тогава започват първите инсталации на STEVORA и ще можеш да получиш готов комплект за самостоятелна настройка. И в двата случая получаваш новия STEVORA Hub.</span></p>
+    <div class="launch-options">
+      <a href="#contact" data-hub="next" data-pack="STEVORA Lite + Инсталация"><span data-i18n="launch.install">Заяви инсталация</span><b data-i18n="pk2.price">404 €</b><i aria-hidden="true">↗</i></a>
+      <a href="#contact" data-hub="next" data-pack="STEVORA Lite"><span data-i18n="launch.kit">Заяви готов комплект</span><b data-i18n="pk1.price">284 €</b><i aria-hidden="true">↗</i></a>
+      <a href="#contact" data-hub="next" data-pack="STEVORA Дом"><span data-i18n="launch.home">Дом с два стенни панела</span><b data-i18n="pk3.p">от 904 €</b><i aria-hidden="true">↗</i></a>
+    </div>
+    <p class="fine"><span data-i18n="launch.note">Цените са с ДДС. При посещение на повече от 20 км от Пловдив се добавят пътни разходи. Датата се уговаря след заявката.</span></p>
+    <a class="compare-link" href="#install"><span data-i18n="launch.compare">Сравни пакетите</span> ↓</a>
+  </div>
+  <div class="launch-film">
+    <video id="launch" data-film="launch" class="tour" controls preload="none" playsinline width="720" height="1280" poster="assets/video/launch-poster-bg.jpg">
+      <source src="assets/video/launch-bg.mp4" type="video/mp4">
+      <track kind="captions" src="assets/video/launch-bg.vtt" srclang="bg" label="Български">
+    </video>
   </div>
 </section>
 <div class="benefits">
@@ -181,9 +206,9 @@
       <img src="assets/hub-design-front.jpg" width="1600" height="1000" loading="lazy" alt="" hidden>
     </div>
     <div class="rev-copy">
-      <strong data-i18n="rev.status">В РАЗРАБОТКА</strong>
+      <strong data-i18n="rev.status">ОТ 15 МАРТ 2027 Г.</strong>
       <h3>STEVORA Hub</h3>
-      <p data-i18n="rev.info">Подготвяме нов хъб, за да свързваш повече устройства директно у дома. От едно място ще можеш да приглушиш осветлението, да настроиш отоплението и да провериш дали прозорците са затворени.</p>
+      <p data-i18n="rev.info">Новият STEVORA Hub е част от всеки пакет още от първия ден. Управляваш съвместимите лампи, щори и отопление от едно място.</p>
       <p class="fine" data-i18n="rev.note">Разгледай дизайна от различни страни. Показаните изображения са 3D визуализации.</p>
       <div class="angles">
         <button type="button" aria-pressed="true" data-i18n="rev.0">Общ вид</button>
@@ -226,7 +251,7 @@
     <button aria-pressed="false" data-i18n="clip.phone">Телефон</button>
   </div>
   <div class="clip">
-  <p class="sec-lead" data-i18n="vd.lead">Разгледай новия интерфейс на STEVORA и проекта за следващия хъб. Кадрите са от демонстрационен дом.</p>
+  <p class="sec-lead" data-i18n="vd.lead">Разгледай интерфейса и дизайна на новия STEVORA Hub. Кадрите са от демонстрационен дом.</p>
   <video id="tour" data-film="stevora" class="tour" controls preload="none" playsinline poster="assets/video/poster-bg.jpg?v=demo17"><source src="assets/video/stevora-bg.mp4?v=demo17" type="video/mp4"><track kind="captions" src="assets/video/stevora-bg.vtt?v=demo17" srclang="bg" label="Български"></video>
   </div>
   <div class="clip">
@@ -267,37 +292,30 @@
     </div>
     <a class="result" href="#contact" hidden><span aria-live="polite"></span><svg class="icon i-diagonal" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
   </div>
-  <p class="fine" data-i18n="pack.standard.note">Пакетите Lite и Дом включват стандартния STEVORA Hub.</p>
+  <p class="fine" data-i18n="pack.hub.note">Всички пакети включват новия STEVORA Hub от 15 март 2027 г. Приемаме предварителни заявки още сега.</p>
   <div class="packs">
     <article class="pack"><h3>STEVORA Lite</h3><p class="pk-d" data-i18n="pk1.d">За самостоятелна настройка у дома.</p><div class="pk-p"><b data-i18n="pk1.price">284 €</b><small data-i18n="pk.fin">с включен ДДС</small></div>
-      <ul class="ul"><li data-i18n="lite.i1">STEVORA Hub с предварително инсталирана STEVORA OS.</li><li data-i18n="lite.i2">Достъп с покана до приложението за Android</li><li data-i18n="lite.i3">Подготвяме и тестваме хъба преди изпращане.</li><li data-i18n="pk.w">1 година гаранция за производствени дефекти на хардуера</li></ul>
-      <a class="btn btn-sm" href="#contact" data-hub="standard" data-pack="STEVORA Lite" data-i18n="pk.cta">Към запитването</a></article>
+      <ul class="ul"><li data-i18n="lite.i1">Новият STEVORA Hub с инсталирана STEVORA OS.</li><li data-i18n="lite.i2">Достъп с покана до приложението за Android</li><li data-i18n="lite.i3">Подготвяме и тестваме хъба преди изпращане.</li><li data-i18n="pk.w">1 година гаранция за производствени дефекти на хардуера</li></ul>
+      <a class="btn btn-sm" href="#contact" data-hub="next" data-pack="STEVORA Lite" data-i18n="pk.cta">Подай заявка</a></article>
     <article class="pack hot"><h3 data-i18n="pk2.title">STEVORA Lite с инсталация</h3><div class="pk-p"><b data-i18n="pk2.price">404 €</b><small data-i18n="pk.travel">+ пътни разходи над 20 км от Пловдив</small></div>
       <ul class="ul"><li data-i18n="pk2.i1">Всичко от STEVORA Lite</li><li data-i18n="pk2.i2">Оглед, инсталация и настройка на място (120 €)</li><li data-i18n="pk2.i3">Обучение у дома при инсталацията</li></ul>
-      <a class="btn btn-sm" href="#contact" data-hub="standard" data-pack="STEVORA Lite + Инсталация" data-i18n="pk.cta">Към запитването</a></article>
+      <a class="btn btn-sm" href="#contact" data-hub="next" data-pack="STEVORA Lite + Инсталация" data-i18n="pk.cta">Подай заявка</a></article>
     <article class="pack"><h3 data-i18n="pk3.h">STEVORA Дом</h3><p class="pk-d" data-i18n="pk3.d">За управление от два стенни панела.</p><div class="pk-p"><b data-i18n="pk3.p">от 904 €</b><small data-i18n="pk.travel">+ пътни разходи над 20 км от Пловдив</small></div>
       <ul class="ul"><li data-i18n="pk3.i1">Хъбът и всички услуги от Lite с инсталация</li><li data-i18n="pk3.i2">Два таблета за стена с настройка и монтаж, от 250 € всеки</li><li data-i18n="pk3.i3">1 година гаранция за производствени дефекти на всички компоненти</li></ul>
-      <a class="btn btn-sm" href="#contact" data-hub="standard" data-pack="STEVORA Дом" data-i18n="pk.cta">Към запитването</a></article>
+      <a class="btn btn-sm" href="#contact" data-hub="next" data-pack="STEVORA Дом" data-i18n="pk.cta">Подай заявка</a></article>
     <article class="pack"><h3 data-i18n="pk4.h">Пакет по поръчка</h3><p class="pk-d" data-i18n="pk4.d">За допълнителни панели, специфични устройства или поддръжка.</p><div class="pk-p"><b data-i18n="pk4.p">индивидуална оферта</b><small data-i18n="pk4.s">след консултация за 50 €</small></div>
       <ul class="ul"><li data-i18n="pk4.i1">Оглед и план според устройствата в дома</li><li data-i18n="pk4.i2">Цена за поддръжка според проблема, на място или от разстояние</li></ul>
-      <a class="btn btn-sm" href="#contact" data-pack="custom" data-i18n="pk.cta">Към запитването</a></article>
+      <a class="btn btn-sm" href="#contact" data-pack="custom" data-hub="next" data-i18n="pk.cta">Подай заявка</a></article>
   </div>
-  <div class="packs one">
-    <article class="pack">
-      <h3 data-i18n="pack.next.h">Новият STEVORA Hub</h3>
-      <p class="pk-d" data-i18n="pack.next.p">Разработваме нов модел за директна връзка с повече устройства. Той ще се предлага отделно от сегашните пакети.</p>
-      <p class="price ok" data-i18n="pack.next.quote">Цената предстои да се обяви</p>
-      <a class="btn" href="#contact" data-pack="next-interest" data-hub="next" data-i18n="pack.next.cta">Заяви интерес</a>
-    </article>
-  </div>
+
   <p class="fine" data-i18n="lite.fine">Телефонът се осигурява отделно. За посещения на повече от 20 км от Пловдив пътните разходи са 0,37 €/км за разстоянието над 20 км във всяка посока.</p>
   <p class="fine" data-i18n="inst.terms">Ако купиш системата с инсталация от нас, приспадаме платените 50 € за консултация от цената на инсталацията. При самостоятелна инсталация таксата за консултация не се възстановява.</p>
   </div>
   <div class="catalog-page">
   <h3 class="sub" data-i18n="inst.models">Модели STEVORA Hub</h3>
   <div class="hub-options">
-    <article class="pack"><img src="assets/os-home.jpg" alt="" loading="lazy"><h3 data-i18n="hub.standard">STEVORA Hub</h3><p data-i18n="hub.standard.desc">Управлявай съвместими устройства през домашната мрежа. За някои безжични устройства е нужна допълнителна връзка, която не е включена в пакета.</p></article>
-    <article class="pack"><img src="assets/hub-design-hero.jpg" alt="" loading="lazy"><h3 data-i18n="hub.next">Новият STEVORA Hub · в разработка</h3><p data-i18n="hub.next.desc">Планираме директно свързване на съвместими лампи, контакти и сензори. Проверяваме кои устройства ще работят с новия хъб.</p></article>
+    <article class="pack"><img src="assets/hub-design-hero.jpg" alt="" loading="lazy"><h3 data-i18n="hub.next">Новият STEVORA Hub</h3><p data-i18n="hub.next.desc">Включен е във всички пакети от 15 март 2027 г. Преди да избереш устройства, ще проверим съвместимостта им.</p></article>
+    <article class="pack"><img src="assets/os-home.jpg" alt="" loading="lazy"><h3 data-i18n="hub.standard">Стандартен STEVORA Hub</h3><p data-i18n="hub.standard.desc">Управлявай съвместими устройства през домашната мрежа. За някои безжични устройства е нужна допълнителна връзка, която не е включена в пакета.</p></article>
   </div>
   </div>
   <div class="catalog-page">
@@ -311,7 +329,7 @@
   </div>
   <div class="catalog-page">
   <h3 class="sub" data-i18n="ad.h">Допълнителни устройства</h3>
-  <label class="catalog-filter" for="device-hub"><span data-i18n="catalog.pick">Покажи устройства за</span><select id="device-hub" aria-controls="lan-devices wireless-devices"><option value="all" data-i18n="catalog.all">Всички хъбове</option><option value="standard" data-i18n="hub.standard">STEVORA Hub</option><option value="next" data-i18n="hub.next">Новият STEVORA Hub · в разработка</option></select></label>
+  <label class="catalog-filter" for="device-hub"><span data-i18n="catalog.pick">Покажи устройства за</span><select id="device-hub" aria-controls="lan-devices wireless-devices"><option value="all" data-i18n="catalog.all">Всички хъбове</option><option value="standard" data-i18n="hub.standard">Стандартен STEVORA Hub</option><option value="next" data-i18n="hub.next">Новият STEVORA Hub</option></select></label>
 <div id="lan-devices">
   <h3 class="sub">STEVORA Hub</h3>
   <p data-i18n="lan.info">Изпрати ни марката и модела на устройствата у дома. Ще проверим кои можеш да управляваш през домашната мрежа и за кои ще ти трябва допълнително оборудване.</p>
@@ -329,7 +347,7 @@
   <div class="packs one">
     <article class="pack hot"><h3 data-i18n="ad.ph">Пакет „Отопление“</h3><div class="pk-p"><b data-i18n="ad.price">140 €</b><small data-i18n="pk.fin">с включен ДДС</small></div>
       <ul class="ul"><li data-i18n="ad.pi1">4 смарт радиаторни термостата</li><li data-i18n="ad.pi3">При поръчка с инсталация настройваме стаите, температурите и графиците.</li></ul>
-      <a class="btn btn-sm" href="#contact" data-pack="Пакет Отопление" data-hub="next" data-i18n="pk.cta">Към запитването</a></article>
+      <a class="btn btn-sm" href="#contact" data-pack="Пакет Отопление" data-hub="next" data-i18n="pk.cta">Подай заявка</a></article>
   </div>
 
 <div class="grid g3 opts"><article class="card pkg"><h4 data-i18n="catalog.wireless.plug.h">Умни контакти</h4><p data-i18n="catalog.wireless.plug.p">Включване и изключване на свързани уреди.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article><article class="card pkg"><h4 data-i18n="catalog.wireless.lights.h">Лампи и осветление</h4><p data-i18n="catalog.wireless.lights.p">Управление на светлината и яркостта според модела.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article><article class="card pkg"><h4 data-i18n="catalog.wireless.sensors.h">Сензори</h4><p data-i18n="catalog.wireless.sensors.p">За движение, отваряне на врата или прозорец, температура и влажност.</p><p class="price ok" data-i18n="catalog.quote">Цена според модела</p></article></div>
@@ -439,11 +457,12 @@
   <h2 data-i18n="faq.h">Често задавани въпроси</h2>
   </div>
   <div class="faq">
+    <details name="answers"><summary data-i18n="faq.start">Кога започват инсталациите?</summary><p data-i18n="faq.date">От 15 март 2027 г. започват първите инсталации и предлагаме готови комплекти с новия STEVORA Hub. Можеш да подадеш предварителна заявка още сега. Ще уточним датата с теб по имейл или телефон.</p></details>
     <details name="answers"><summary data-i18n="faq.q1">За какво служи STEVORA?</summary><p data-i18n="faq.a1">От един екран можеш да управляваш съвместими лампи, термостати и други устройства у дома.</p></details>
     <details name="answers"><summary data-i18n="faq.q2">Трябва ли да инсталирам Home Assistant отделно?</summary><p data-i18n="faq.a2">STEVORA OS включва Home Assistant. Мобилните приложения на STEVORA се свързват само със STEVORA OS.</p></details>
     <details name="answers"><summary data-i18n="faq.q3">Какво работи без интернет?</summary><p data-i18n="faq.a3">В домашната мрежа можеш да управляваш устройствата с локална връзка. За устройства, които работят само през облака на производителя, е нужен интернет.</p></details>
     <details name="answers"><summary data-i18n="faq.q4">Ще работят ли устройствата, които вече имам?</summary><p data-i18n="faq.a4">Изпрати ни марката и модела. При консултацията проверяваме дали устройството работи със STEVORA и кои функции поддържа.</p></details>
-    <details name="answers"><summary data-i18n="faq.q5">Как да получа мобилното приложение?</summary><p data-i18n="faq.a5">Приложенията са достъпни с покана. <a href="#contact">Поискай достъп.</a></p></details>
+    <details name="answers"><summary data-i18n="faq.q5">Как да получа мобилното приложение?</summary><p data-i18n="faq.a5">Приложенията са достъпни с покана. <a href="#contact" data-topic="other">Поискай достъп.</a></p></details>
     <details name="answers"><summary data-i18n="faq.q6">Колко струва да започна?</summary><p data-i18n="faq.a6">STEVORA Lite струва 284 € или 404 € с инсталация. Цените включват ДДС. Извън първите 20 км от Пловдив се начисляват пътни разходи. <a href="#install">Виж пакетите, услугите и условията.</a></p></details>
     <details name="answers"><summary data-i18n="faq.q7">Кой има достъп до дома ми?</summary><p data-i18n="faq.a7">Управлението на локалните устройства се извършва в домашната мрежа. Техник получава отдалечен достъп само с твое разрешение. <a href="#privacy">Повече за поверителността.</a></p></details>
     <details name="answers"><summary data-i18n="faq.q8">STEVORA официален продукт на Home Assistant ли е?</summary><p data-i18n="faq.a8">STEVORA е независим проект. Home Assistant е търговска марка на Open Home Foundation.</p></details>
@@ -452,24 +471,24 @@
 
 <section id="contact" class="sec alt">
   <div class="intro-block">
-  <div class="kicker"><span data-i18n="k.contact">Запитване</span></div>
-  <h2 data-i18n="ct.h">Свържи се с нас</h2>
-  <p class="sec-lead" data-i18n="ct.lead">Избери пакет или опиши какво искаш да управляваш у дома. После прегледай и изпрати запитването от своята поща.</p>
+  <div class="kicker"><span data-i18n="k.contact">От 15 март 2027 г.</span></div>
+  <h2 data-i18n="ct.h">Подай предварителна заявка</h2>
+  <p class="sec-lead" data-i18n="ct.lead">Избери инсталация или готов комплект. Включваме новия STEVORA Hub във всеки пакет. Изпрати подготвения имейл от пощата си, за да получим заявката. След това ще уточним дата с теб.</p>
   <div class="contacts">
     <div><b data-i18n="ct.c1">Имейл</b><span data-site="email">stephan.georgiev13@gmail.com</span></div>
     <div><b data-i18n="ct.c2">Телефон</b><span data-site="phone">+359 879 965 528</span></div>
     <div><b data-i18n="ct.c3">Собственик</b><span data-site="company">Стефан Божидаров Георгиев (Stefan Bojidarov Georgiev)</span></div>
   </div>
   </div>
-  <form id="form" class="form" novalidate>
+  <form id="form" class="form">
     <label><span data-i18n="ct.name">Име</span><input name="name" autocomplete="name" required></label>
     <label><span data-i18n="ct.email">Имейл</span><input name="email" type="email" autocomplete="email" required></label>
     <label><span data-i18n="ct.phone">Телефон (по желание)</span><input name="phone" type="tel" autocomplete="tel"></label>
     <label><span data-i18n="ct.city">Населено място или област</span><input name="city"></label>
-    <label class="full"><span data-i18n="ct.type">Тема на запитването</span>
-      <select name="type"><option value="STEVORA Lite" data-i18n="topic.lite">STEVORA Lite</option><option value="STEVORA Lite + Инсталация" data-i18n="topic.installed">STEVORA Lite с инсталация</option><option value="STEVORA Дом" data-i18n="topic.home">STEVORA Дом</option><option value="next-interest" data-i18n="topic.next">Интерес към новия STEVORA Hub</option><option value="custom" data-i18n="topic.custom">Пакет по поръчка</option><option value="Пакет Отопление" data-i18n="topic.heating">Пакет „Отопление“</option><option value="Допълнителни опции / Add-ons" data-i18n="topic.addons">Допълнителни устройства</option><option value="Консултация / Consultation" data-i18n="topic.consult">Консултация</option><option value="Инсталация на системата / System installation" data-i18n="topic.install">Инсталация на системата</option><option value="Стенни панели / Wall panels" data-i18n="topic.panels">Стенни панели</option><option value="Друго / Other" data-i18n="topic.other">Друго</option></select></label>
-    <label class="full"><span data-i18n="ct.hub">Предпочитан хъб</span><select name="hub"><option value="" data-i18n="ct.hub.any">Още не съм избрал</option><option value="standard" data-i18n="hub.standard">STEVORA Hub</option><option value="next" data-i18n="hub.next">Новият STEVORA Hub · в разработка</option></select></label>
-    <label class="full"><span data-i18n="ct.msg">Твоето запитване</span><textarea name="msg" rows="4"></textarea></label>
+    <label class="full"><span data-i18n="ct.type">Пакет или услуга</span>
+      <select name="type"><option value="STEVORA Lite" data-i18n="topic.lite">STEVORA Lite · готов комплект · 284 €</option><option value="STEVORA Lite + Инсталация" selected data-i18n="topic.installed">STEVORA Lite с инсталация · 404 €</option><option value="STEVORA Дом" data-i18n="topic.home">STEVORA Дом · от 904 €</option><option value="next-interest" data-i18n="topic.next">Въпрос за новия STEVORA Hub</option><option value="custom" data-i18n="topic.custom">Пакет по поръчка</option><option value="Пакет Отопление" data-i18n="topic.heating">Пакет „Отопление“</option><option value="Допълнителни опции / Add-ons" data-i18n="topic.addons">Допълнителни устройства</option><option value="Консултация / Consultation" data-i18n="topic.consult">Консултация</option><option value="Инсталация на системата / System installation" data-i18n="topic.install">Инсталация на системата</option><option value="Стенни панели / Wall panels" data-i18n="topic.panels">Стенни панели</option><option value="Друго / Other" data-i18n="topic.other">Друго</option></select></label>
+    <label class="full"><span data-i18n="ct.hub">Модел</span><select name="hub"><option value="" data-i18n="ct.hub.any">Още не съм избрал</option><option value="standard" data-i18n="hub.standard">Стандартен STEVORA Hub</option><option value="next" selected data-i18n="hub.next">Новият STEVORA Hub</option></select></label>
+    <label class="full"><span data-i18n="ct.msg">Стаи, устройства и предпочитан период (по желание)</span><textarea name="msg" rows="4"></textarea></label>
     <label class="check full"><input type="checkbox" name="consent" required><span data-i18n="ct.consent">Разрешавам данните ми да бъдат включени в имейла, за да получа отговор.</span></label>
     <button class="btn" type="submit" data-i18n="ct.send">Подготви имейл</button>
     <p id="form-msg" class="fine full" role="status"></p>
@@ -502,8 +521,8 @@
 </footer>
 
 <script src="config.js"></script>
-<script src="app.js?v=panorama1"></script>
-<script src="atmosphere.js?v=panorama1"></script>
-<script src="experience.js?v=panorama1"></script>
+<script src="app.js?v=launch27"></script>
+<script src="atmosphere.js?v=launch27"></script>
+<script src="experience.js?v=launch27"></script>
 </body>
 </html>

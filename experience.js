@@ -67,9 +67,9 @@
   revealAnchor();
   window.addEventListener('hashchange',revealAnchor);
 
-  // The hero opens the overview in a cinema view without duplicating playback.
+  // The hero opens the launch film in a cinema view without duplicating playback.
   const cinema = one('#cinema');
-  const overview = one('#tour');
+  const overview = one('#launch');
   const home = overview.parentNode;
   one('.watch').onclick = event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey) return;

@@ -6,7 +6,7 @@ Live site: https://stefan1318.github.io/stevora/ (GitHub Pages, branch `main`).
 
 ## Structure
 - `atmosphere.js` — four living room scenes with simulated lighting, temperature and blinds. Optional background music stops when a video plays, the demo opens or the scene leaves the screen.
-- `experience.js` — room and hub galleries, video controls, interactive demo and package recommendations. The new hub is shown in development using design renders.
+- `experience.js` — room and hub galleries, video controls, interactive demo and package recommendations. The launch section at `#start` announces first installations and kits from 15 March 2027. All three packages use the new hub. The website prepares an email request and does not reserve appointments.
 - `assets/interior/` — generated views of the living room and an SVG mask for the window blinds. The architectural image in `assets/villa.jpg` illustrates the section for developers.
 - `assets/fonts/` — locally hosted Manrope fonts and their license.
 - `index.html`, `style.css`, `app.js` — page, styles, language switch and English texts (`data-i18n`).
