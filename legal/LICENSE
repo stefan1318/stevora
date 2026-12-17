@@ -1,0 +1,38 @@
+STEVORA Proprietary License
+
+Copyright (c) 2026 Stefan Bojidarov Georgiev (the "Owner").
+All rights reserved. Contact: stephan.georgiev13@gmail.com
+
+1. Scope. This license covers only the source code, binaries, design, texts,
+   images and other material of STEVORA OS, STEVORA for Android and STEVORA for
+   iOS that were created by or for the Owner ("STEVORA Material").
+
+2. No license granted. Except as stated in sections 3 and 4, no permission is
+   granted to use, copy, modify, merge, publish, distribute, sublicense, sell,
+   create derivative works of, or offer as a service any STEVORA Material
+   without the Owner's prior written permission.
+
+3. End users. A person who receives an official STEVORA binary from the Owner
+   may install and use it, unmodified, under the STEVORA User Terms.
+
+4. Third-party components. Components listed in THIRD_PARTY_NOTICES stay under
+   their own licenses. Nothing here limits any right those licenses give you,
+   including rights under the GNU GPL and LGPL and the Apache License 2.0.
+   If this license conflicts with a third-party license for that component,
+   the third-party license prevails.
+
+5. Earlier versions. This license does not withdraw rights already granted for
+   copies published earlier under another license.
+
+6. Hosting services. Rights that a hosting service's terms give to its users
+   (for example viewing and forking on GitHub) are not extended by this file.
+
+7. Trademarks. The STEVORA name and logos may not be used without written
+   permission. Home Assistant is a trademark of the Open Home Foundation.
+   STEVORA is not affiliated with or endorsed by it.
+
+8. No warranty; liability. THE STEVORA MATERIAL IS PROVIDED "AS IS", WITHOUT
+   WARRANTY OF ANY KIND. TO THE EXTENT PERMITTED BY LAW, THE OWNER IS NOT LIABLE
+   FOR ANY DAMAGE ARISING FROM IT. Mandatory consumer rights are not affected.
+
+9. Governing law. The law of the Republic of Bulgaria.

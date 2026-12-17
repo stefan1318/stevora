@@ -376,7 +376,7 @@
   <p class="sec-lead" data-i18n="sn.lead">Подготвяме услуги за диагностика, поддръжка и гласово управление. Можеш да използваш локалното управление на дома и без тях.</p>
   <div class="grid g3">
     <article class="pack"><h3 data-i18n="sn.1h">STEVORA Cloud Basic</h3><p class="pk-d" data-i18n="sn.1d">Известия за състоянието на хъба.</p><div class="pk-p"><b data-i18n="sn.1p">0 €</b><small data-i18n="sn.1s">включено</small></div>
-      <details><summary><span data-i18n="plans.more">Какво включва</span><i></i></summary><ul class="ul"><li data-i18n="sn.1i1">С твое съгласие хъбът изпраща данни за версията, хардуера и установените проблеми.</li><li data-i18n="sn.1i2">Получаваш известия и препоръки в STEVORA.</li><li data-i18n="sn.1i3">Докладите не включват име, адрес или данни за контакт.</li></ul></details></article>
+      <details><summary><span data-i18n="plans.more">Какво включва</span><i></i></summary><ul class="ul"><li data-i18n="sn.1i1">След приемане на политиката за поверителност хъбът изпраща анонимни данни за версията, хардуера и установените проблеми.</li><li data-i18n="sn.1i2">Получаваш известия и препоръки в STEVORA.</li><li data-i18n="sn.1i3">Докладите не включват име, адрес или данни за контакт.</li></ul></details></article>
     <article class="pack"><h3 data-i18n="sn.2h">STEVORA Cloud Care</h3><p class="pk-d" data-i18n="sn.2d">Помощ от техник при проблем.</p><div class="pk-p"><b data-i18n="sn.2p">3,99 €/мес</b><small data-i18n="sn.2s">с ДДС</small></div>
       <details><summary><span data-i18n="plans.more">Какво включва</span><i></i></summary><ul class="ul"><li data-i18n="sn.2i1">Профил на дома с история на заявките за помощ.</li><li data-i18n="sn.2i2">Ти разрешаваш достъп на техник за ограничено време.</li><li data-i18n="sn.2i3">Приоритет при заявка за поддръжка.</li></ul></details></article>
     <article class="pack"><h3 data-i18n="sn.3h">STEVORA AI</h3><p class="pk-d" data-i18n="sn.3d">Управляваш дома с глас или текст.</p><div class="pk-p"><b data-i18n="sn.3p">от 2,99 €/мес</b><small data-i18n="sn.3s">с ДДС</small></div>
@@ -511,6 +511,7 @@
   <details class="legal" id="privacy"><summary data-i18n="pv.h">Поверителност</summary>
     <p data-i18n="pv.p1">Сайтът не използва проследяващи бисквитки, реклами или външни скриптове. Запитването се изпраща само когато натиснеш „Изпрати“ в пощата си.</p>
     <p data-i18n="pv.p2">За данните от системата виж <a data-site-href="privacy" href="https://github.com/stefan1318/stevora-os-updates/blob/main/PRIVACY.md">политиката за поверителност на STEVORA</a>. Тя е достъпна и при инсталация.</p>
+    <p data-i18n="pv.p3">Облачните услуги STEVORA Cloud са планирани (очаквани от март 2027 г.) и още не работят. Когато заработят, са по желание: системата изпраща само анонимни здравни доклади без лични данни, AI заявките се обработват в ЕС, а отдалечен достъп на техник има само с твое разрешение и за ограничено време. Данните и профилът могат да се изтрият от системата. Подробности: политиката за поверителност по-горе.</p>
   </details>
   <details class="legal" id="terms"><summary data-i18n="tm.h">Лицензи и условия</summary>
     <p data-i18n="ft.p">STEVORA е независим проект. Home Assistant и Open Home Foundation не са свързани с проекта и не го одобряват официално. Всички марки принадлежат на съответните им притежатели.</p>
@@ -531,5 +532,7 @@
 <script src="app.js?v=first50"></script>
 <script src="atmosphere.js?v=first50"></script>
 <script src="experience.js?v=first50"></script>
+<dialog id="legal-dialog" class="legal-dialog" aria-labelledby="legal-title"><div class="legal-head"><h2 id="legal-title"></h2><button type="button" id="legal-close" aria-label="Затвори / Close">×</button></div><div id="legal-body" class="legal-body"></div><p class="legal-src"><a id="legal-src-link" href="#" target="_blank" rel="noopener noreferrer"></a></p></dialog>
+<script src="legal.js"></script>
 </body>
 </html>
